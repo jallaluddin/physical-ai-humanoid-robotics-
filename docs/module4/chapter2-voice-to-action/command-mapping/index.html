@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-module4/chapter2-voice-to-action/command-mapping" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">Command Mapping | Physical AI &amp; Humanoid Robotics</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/command-mapping"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Command Mapping | Physical AI &amp; Humanoid Robotics"><meta data-rh="true" name="description" content="This section explores how recognized speech is mapped to robot-understandable commands in Vision-Language-Action (VLA) systems. Command mapping bridges the gap between natural language understanding and robotic action execution, requiring sophisticated processing to translate high-level intentions into executable behaviors."><meta data-rh="true" property="og:description" content="This section explores how recognized speech is mapped to robot-understandable commands in Vision-Language-Action (VLA) systems. Command mapping bridges the gap between natural language understanding and robotic action execution, requiring sophisticated processing to translate high-level intentions into executable behaviors."><link data-rh="true" rel="icon" href="/physical-ai-humanoid-robotics-/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/command-mapping"><link data-rh="true" rel="alternate" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/command-mapping" hreflang="en"><link data-rh="true" rel="alternate" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/command-mapping" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Command Mapping","item":"https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/command-mapping"}]}</script><link rel="alternate" type="application/rss+xml" href="/physical-ai-humanoid-robotics-/blog/rss.xml" title="Physical AI &amp; Humanoid Robotics RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/physical-ai-humanoid-robotics-/blog/atom.xml" title="Physical AI &amp; Humanoid Robotics Atom Feed"><link rel="stylesheet" href="/physical-ai-humanoid-robotics-/assets/css/styles.9c53a5ce.css">
+<script src="/physical-ai-humanoid-robotics-/assets/js/runtime~main.95619c4d.js" defer="defer"></script>
+<script src="/physical-ai-humanoid-robotics-/assets/js/main.c9a64bee.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/physical-ai-humanoid-robotics-/img/logo.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/physical-ai-humanoid-robotics-/"><div class="navbar__logo"><img src="/physical-ai-humanoid-robotics-/img/logo.svg" alt="Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/physical-ai-humanoid-robotics-/img/logo.svg" alt="Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Physical AI &amp; Robotics</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/physical-ai-humanoid-robotics-/docs/intro">Modules</a><a class="navbar__item navbar__link" href="/physical-ai-humanoid-robotics-/blog">Blog</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/jallaluddin/frontend-book" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/physical-ai-humanoid-robotics-/docs/intro"><span title="Physical AI &amp; Humanoid Robotics" class="linkLabel_WmDU">Physical AI &amp; Humanoid Robotics</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module-1/introduction"><span title="Module 1: The Robotic Nervous System (ROS 2)" class="categoryLinkLabel_W154">Module 1: The Robotic Nervous System (ROS 2)</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module2/"><span title="Module 2: Digital Twin Simulation (Gazebo &amp; Unity)" class="categoryLinkLabel_W154">Module 2: Digital Twin Simulation (Gazebo &amp; Unity)</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module3/"><span title="Module 3: AI-Robot Brain using NVIDIA Isaac™" class="categoryLinkLabel_W154">Module 3: AI-Robot Brain using NVIDIA Isaac™</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/physical-ai-humanoid-robotics-/docs/module4/"><span title="Module 4: Vision-Language-Action (VLA) Systems" class="categoryLinkLabel_W154">Module 4: Vision-Language-Action (VLA) Systems</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/"><span title="Module 4 - Vision-Language-Action (VLA) Systems" class="linkLabel_WmDU">Module 4 - Vision-Language-Action (VLA) Systems</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter1-vla-architecture/"><span title="Chapter 1: VLA Architecture Fundamentals" class="categoryLinkLabel_W154">Chapter 1: VLA Architecture Fundamentals</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/"><span title="Chapter 2: Voice-to-Action Pipelines" class="categoryLinkLabel_W154">Chapter 2: Voice-to-Action Pipelines</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/"><span title="Voice-to-Action Pipelines" class="linkLabel_WmDU">Voice-to-Action Pipelines</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/speech-recognition"><span title="Speech Recognition Concepts" class="linkLabel_WmDU">Speech Recognition Concepts</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/command-mapping"><span title="Command Mapping" class="linkLabel_WmDU">Command Mapping</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/pipeline-architectures"><span title="Pipeline Architectures" class="linkLabel_WmDU">Pipeline Architectures</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter3-cognitive-planning/"><span title="Chapter 3: Cognitive Planning with LLMs" class="categoryLinkLabel_W154">Chapter 3: Cognitive Planning with LLMs</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/"><span title="Chapter 4: Capstone - Autonomous Humanoid System" class="categoryLinkLabel_W154">Chapter 4: Capstone - Autonomous Humanoid System</span></a></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/glossary"><span title="VLA Systems Glossary" class="linkLabel_WmDU">VLA Systems Glossary</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/references"><span title="VLA Systems References" class="linkLabel_WmDU">VLA Systems References</span></a></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/physical-ai-humanoid-robotics-/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Module 4: Vision-Language-Action (VLA) Systems</span></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Chapter 2: Voice-to-Action Pipelines</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Command Mapping</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Command Mapping</h1></header>
+<p>This section explores how recognized speech is mapped to robot-understandable commands in Vision-Language-Action (VLA) systems. Command mapping bridges the gap between natural language understanding and robotic action execution, requiring sophisticated processing to translate high-level intentions into executable behaviors.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overview-of-command-mapping">Overview of Command Mapping<a href="#overview-of-command-mapping" class="hash-link" aria-label="Direct link to Overview of Command Mapping" title="Direct link to Overview of Command Mapping" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="from-language-to-action">From Language to Action<a href="#from-language-to-action" class="hash-link" aria-label="Direct link to From Language to Action" title="Direct link to From Language to Action" translate="no">​</a></h3>
+<p>Command mapping transforms linguistic representations into robotic actions:</p>
+<ul>
+<li class=""><strong>Intent Extraction</strong>: Identifying the user&#x27;s goal from the recognized command</li>
+<li class=""><strong>Action Selection</strong>: Choosing appropriate robot behaviors to achieve the goal</li>
+<li class=""><strong>Parameter Extraction</strong>: Determining specific parameters for actions</li>
+<li class=""><strong>Constraint Application</strong>: Applying spatial, temporal, or safety constraints</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="role-in-vla-systems">Role in VLA Systems<a href="#role-in-vla-systems" class="hash-link" aria-label="Direct link to Role in VLA Systems" title="Direct link to Role in VLA Systems" translate="no">​</a></h3>
+<p>In VLA systems, command mapping is enhanced by visual context:</p>
+<ul>
+<li class=""><strong>Object Grounding</strong>: Connecting linguistic references to visual objects</li>
+<li class=""><strong>Spatial Grounding</strong>: Understanding spatial relationships in the environment</li>
+<li class=""><strong>Context Integration</strong>: Using environmental context to refine command interpretation</li>
+<li class=""><strong>Feedback Incorporation</strong>: Adjusting mappings based on action outcomes</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="command-understanding">Command Understanding<a href="#command-understanding" class="hash-link" aria-label="Direct link to Command Understanding" title="Direct link to Command Understanding" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="intent-classification">Intent Classification<a href="#intent-classification" class="hash-link" aria-label="Direct link to Intent Classification" title="Direct link to Intent Classification" translate="no">​</a></h3>
+<p>Classifying user commands into categories:</p>
+<ul>
+<li class=""><strong>Action Types</strong>: Move, grasp, manipulate, navigate, communicate</li>
+<li class=""><strong>Task Categories</strong>: Cleaning, organizing, transporting, monitoring</li>
+<li class=""><strong>Interaction Types</strong>: Assistance, information retrieval, entertainment</li>
+<li class=""><strong>Domain-Specific Categories</strong>: Task-specific command types</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="semantic-parsing">Semantic Parsing<a href="#semantic-parsing" class="hash-link" aria-label="Direct link to Semantic Parsing" title="Direct link to Semantic Parsing" translate="no">​</a></h3>
+<p>Breaking down commands into structured representations:</p>
+<ul>
+<li class=""><strong>Predicate-Argument Structures</strong>: Identifying actions and their participants</li>
+<li class=""><strong>Dependency Relations</strong>: Understanding grammatical relationships</li>
+<li class=""><strong>Logical Forms</strong>: Representing meaning in formal structures</li>
+<li class=""><strong>Frame Semantics</strong>: Using semantic frames to represent actions</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="entity-recognition">Entity Recognition<a href="#entity-recognition" class="hash-link" aria-label="Direct link to Entity Recognition" title="Direct link to Entity Recognition" translate="no">​</a></h3>
+<p>Identifying entities mentioned in commands:</p>
+<ul>
+<li class=""><strong>Object References</strong>: Specific objects to act upon</li>
+<li class=""><strong>Location References</strong>: Spatial locations for actions</li>
+<li class=""><strong>Attribute References</strong>: Properties of objects or locations</li>
+<li class=""><strong>Temporal References</strong>: Time-related information</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="spatial-reasoning">Spatial Reasoning<a href="#spatial-reasoning" class="hash-link" aria-label="Direct link to Spatial Reasoning" title="Direct link to Spatial Reasoning" translate="no">​</a></h3>
+<p>Understanding spatial relationships in commands:</p>
+<ul>
+<li class=""><strong>Topological Relations</strong>: Inside, outside, on, under, next to</li>
+<li class=""><strong>Projective Relations</strong>: Left, right, front, back relative to perspectives</li>
+<li class=""><strong>Distance Relations</strong>: Near, far, close to, next to</li>
+<li class=""><strong>Path Relations</strong>: Routes and trajectories for navigation</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mapping-strategies">Mapping Strategies<a href="#mapping-strategies" class="hash-link" aria-label="Direct link to Mapping Strategies" title="Direct link to Mapping Strategies" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="rule-based-mapping">Rule-Based Mapping<a href="#rule-based-mapping" class="hash-link" aria-label="Direct link to Rule-Based Mapping" title="Direct link to Rule-Based Mapping" translate="no">​</a></h3>
+<p>Using predefined rules to map language to actions:</p>
+<ul>
+<li class=""><strong>Pattern Matching</strong>: Matching linguistic patterns to action templates</li>
+<li class=""><strong>Semantic Templates</strong>: Predefined mappings for common commands</li>
+<li class=""><strong>Production Rules</strong>: If-then rules for command interpretation</li>
+<li class=""><strong>Finite State Machines</strong>: State-based command processing</li>
+</ul>
+<p>Advantages include interpretability and precision for well-defined domains. Disadvantages include limited flexibility and scalability.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="learning-based-mapping">Learning-Based Mapping<a href="#learning-based-mapping" class="hash-link" aria-label="Direct link to Learning-Based Mapping" title="Direct link to Learning-Based Mapping" translate="no">​</a></h3>
+<p>Using machine learning to learn mappings from data:</p>
+<ul>
+<li class=""><strong>Supervised Learning</strong>: Learning from labeled command-action pairs</li>
+<li class=""><strong>Reinforcement Learning</strong>: Learning through interaction and reward</li>
+<li class=""><strong>Neural Approaches</strong>: Deep learning for end-to-end mapping</li>
+<li class=""><strong>Transfer Learning</strong>: Applying knowledge from similar domains</li>
+</ul>
+<p>Advantages include adaptability and handling of variation. Disadvantages include data requirements and reduced interpretability.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="hybrid-approaches">Hybrid Approaches<a href="#hybrid-approaches" class="hash-link" aria-label="Direct link to Hybrid Approaches" title="Direct link to Hybrid Approaches" translate="no">​</a></h3>
+<p>Combining rule-based and learning approaches:</p>
+<ul>
+<li class=""><strong>Rule-Based Initialization</strong>: Starting with predefined rules</li>
+<li class=""><strong>Learning Refinement</strong>: Improving rules through learning</li>
+<li class=""><strong>Fallback Mechanisms</strong>: Using rules when learning fails</li>
+<li class=""><strong>Interactive Learning</strong>: Combining human feedback with learning</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="integration-with-visual-context">Integration with Visual Context<a href="#integration-with-visual-context" class="hash-link" aria-label="Direct link to Integration with Visual Context" title="Direct link to Integration with Visual Context" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="object-grounding">Object Grounding<a href="#object-grounding" class="hash-link" aria-label="Direct link to Object Grounding" title="Direct link to Object Grounding" translate="no">​</a></h3>
+<p>Connecting linguistic references to visual objects:</p>
+<ul>
+<li class=""><strong>Visual Attention</strong>: Focusing on relevant objects based on language</li>
+<li class=""><strong>Reference Resolution</strong>: Identifying which visual object corresponds to a linguistic reference</li>
+<li class=""><strong>Distinguishing Features</strong>: Using visual features to distinguish objects</li>
+<li class=""><strong>Contextual Disambiguation</strong>: Using scene context to resolve references</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="spatial-grounding">Spatial Grounding<a href="#spatial-grounding" class="hash-link" aria-label="Direct link to Spatial Grounding" title="Direct link to Spatial Grounding" translate="no">​</a></h3>
+<p>Understanding spatial relationships through vision:</p>
+<ul>
+<li class=""><strong>Coordinate Systems</strong>: Establishing spatial reference frames</li>
+<li class=""><strong>Landmark Recognition</strong>: Identifying spatial reference points</li>
+<li class=""><strong>Layout Understanding</strong>: Understanding environmental structure</li>
+<li class=""><strong>Perspective Taking</strong>: Understanding spatial relations from different viewpoints</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="action-feasibility">Action Feasibility<a href="#action-feasibility" class="hash-link" aria-label="Direct link to Action Feasibility" title="Direct link to Action Feasibility" translate="no">​</a></h3>
+<p>Using visual information to assess action feasibility:</p>
+<ul>
+<li class=""><strong>Obstacle Detection</strong>: Identifying obstacles that prevent actions</li>
+<li class=""><strong>Grasp Affordances</strong>: Assessing whether objects can be grasped</li>
+<li class=""><strong>Workspace Limits</strong>: Understanding reachable areas</li>
+<li class=""><strong>Collision Prediction</strong>: Predicting potential collisions</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="state-verification">State Verification<a href="#state-verification" class="hash-link" aria-label="Direct link to State Verification" title="Direct link to State Verification" translate="no">​</a></h3>
+<p>Confirming action outcomes through vision:</p>
+<ul>
+<li class=""><strong>Action Monitoring</strong>: Tracking action execution visually</li>
+<li class=""><strong>Outcome Verification</strong>: Confirming that actions achieved goals</li>
+<li class=""><strong>Failure Detection</strong>: Identifying when actions fail</li>
+<li class=""><strong>Correction Triggering</strong>: Initiating corrective actions when needed</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-implementation">Technical Implementation<a href="#technical-implementation" class="hash-link" aria-label="Direct link to Technical Implementation" title="Direct link to Technical Implementation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="knowledge-representation">Knowledge Representation<a href="#knowledge-representation" class="hash-link" aria-label="Direct link to Knowledge Representation" title="Direct link to Knowledge Representation" translate="no">​</a></h3>
+<p>Representing commands and actions effectively:</p>
+<ul>
+<li class=""><strong>Action Ontologies</strong>: Structured representations of possible actions</li>
+<li class=""><strong>Semantic Frames</strong>: Representing action patterns and participants</li>
+<li class=""><strong>Logical Representations</strong>: Formal logic for precise action specification</li>
+<li class=""><strong>Probabilistic Models</strong>: Handling uncertainty in command interpretation</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="planning-integration">Planning Integration<a href="#planning-integration" class="hash-link" aria-label="Direct link to Planning Integration" title="Direct link to Planning Integration" translate="no">​</a></h3>
+<p>Connecting command mapping to action planning:</p>
+<ul>
+<li class=""><strong>High-Level Planning</strong>: Creating abstract plans from commands</li>
+<li class=""><strong>Task Decomposition</strong>: Breaking down complex commands into subtasks</li>
+<li class=""><strong>Temporal Planning</strong>: Sequencing actions over time</li>
+<li class=""><strong>Resource Allocation</strong>: Managing robot resources during task execution</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="execution-framework">Execution Framework<a href="#execution-framework" class="hash-link" aria-label="Direct link to Execution Framework" title="Direct link to Execution Framework" translate="no">​</a></h3>
+<p>Implementing the command-to-action pipeline:</p>
+<ul>
+<li class=""><strong>Action Libraries</strong>: Collections of available robot actions</li>
+<li class=""><strong>Parameter Binding</strong>: Connecting command parameters to action parameters</li>
+<li class=""><strong>Execution Monitoring</strong>: Tracking action progress</li>
+<li class=""><strong>Exception Handling</strong>: Managing action failures and exceptions</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="confidence-assessment">Confidence Assessment<a href="#confidence-assessment" class="hash-link" aria-label="Direct link to Confidence Assessment" title="Direct link to Confidence Assessment" translate="no">​</a></h3>
+<p>Evaluating the reliability of command mappings:</p>
+<ul>
+<li class=""><strong>Uncertainty Quantification</strong>: Measuring confidence in interpretations</li>
+<li class=""><strong>Ambiguity Detection</strong>: Identifying unclear or ambiguous commands</li>
+<li class=""><strong>Request Clarification</strong>: Seeking additional information when uncertain</li>
+<li class=""><strong>Fallback Strategies</strong>: Alternative actions when confidence is low</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="challenges-and-solutions">Challenges and Solutions<a href="#challenges-and-solutions" class="hash-link" aria-label="Direct link to Challenges and Solutions" title="Direct link to Challenges and Solutions" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ambiguity-resolution">Ambiguity Resolution<a href="#ambiguity-resolution" class="hash-link" aria-label="Direct link to Ambiguity Resolution" title="Direct link to Ambiguity Resolution" translate="no">​</a></h3>
+<p>Handling ambiguous commands through context:</p>
+<ul>
+<li class=""><strong>Referential Ambiguity</strong>: Determining which object is meant by generic terms</li>
+<li class=""><strong>Action Ambiguity</strong>: Clarifying underspecified actions</li>
+<li class=""><strong>Spatial Ambiguity</strong>: Resolving ambiguous spatial references</li>
+<li class=""><strong>Context Integration</strong>: Using multiple sources of context to resolve ambiguity</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="variation-handling">Variation Handling<a href="#variation-handling" class="hash-link" aria-label="Direct link to Variation Handling" title="Direct link to Variation Handling" translate="no">​</a></h3>
+<p>Dealing with linguistic variation:</p>
+<ul>
+<li class=""><strong>Synonymy</strong>: Different words expressing the same concept</li>
+<li class=""><strong>Paraphrasing</strong>: Different ways of expressing the same command</li>
+<li class=""><strong>Negation</strong>: Understanding negative commands and prohibitions</li>
+<li class=""><strong>Quantification</strong>: Handling numerical and quantified expressions</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="robustness-requirements">Robustness Requirements<a href="#robustness-requirements" class="hash-link" aria-label="Direct link to Robustness Requirements" title="Direct link to Robustness Requirements" translate="no">​</a></h3>
+<p>Ensuring reliable command mapping:</p>
+<ul>
+<li class=""><strong>Error Recovery</strong>: Recovering from incorrect interpretations</li>
+<li class=""><strong>Graceful Degradation</strong>: Maintaining functionality despite errors</li>
+<li class=""><strong>Safety Constraints</strong>: Preventing unsafe actions from misinterpretation</li>
+<li class=""><strong>Validation Mechanisms</strong>: Verifying interpretations before execution</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="real-time-processing">Real-Time Processing<a href="#real-time-processing" class="hash-link" aria-label="Direct link to Real-Time Processing" title="Direct link to Real-Time Processing" translate="no">​</a></h3>
+<p>Meeting timing constraints for command mapping:</p>
+<ul>
+<li class=""><strong>Fast Processing</strong>: Quickly interpreting commands for responsive interaction</li>
+<li class=""><strong>Parallel Processing</strong>: Handling multiple aspects of interpretation simultaneously</li>
+<li class=""><strong>Efficient Search</strong>: Rapidly finding appropriate action mappings</li>
+<li class=""><strong>Incremental Processing</strong>: Processing commands as they are received</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="evaluation-and-validation">Evaluation and Validation<a href="#evaluation-and-validation" class="hash-link" aria-label="Direct link to Evaluation and Validation" title="Direct link to Evaluation and Validation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="accuracy-metrics">Accuracy Metrics<a href="#accuracy-metrics" class="hash-link" aria-label="Direct link to Accuracy Metrics" title="Direct link to Accuracy Metrics" translate="no">​</a></h3>
+<p>Measuring command mapping performance:</p>
+<ul>
+<li class=""><strong>Intent Recognition Accuracy</strong>: Correctly identifying command intents</li>
+<li class=""><strong>Parameter Extraction Accuracy</strong>: Correctly extracting action parameters</li>
+<li class=""><strong>Action Selection Accuracy</strong>: Choosing appropriate actions for commands</li>
+<li class=""><strong>Overall Task Success</strong>: Achieving intended goals from commands</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="robustness-metrics">Robustness Metrics<a href="#robustness-metrics" class="hash-link" aria-label="Direct link to Robustness Metrics" title="Direct link to Robustness Metrics" translate="no">​</a></h3>
+<p>Assessing system reliability:</p>
+<ul>
+<li class=""><strong>Error Rate</strong>: Frequency of incorrect interpretations</li>
+<li class=""><strong>Recovery Rate</strong>: Success in recovering from errors</li>
+<li class=""><strong>Ambiguity Handling</strong>: Effectiveness in resolving ambiguous commands</li>
+<li class=""><strong>Variation Handling</strong>: Performance across linguistic variations</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-experience-metrics">User Experience Metrics<a href="#user-experience-metrics" class="hash-link" aria-label="Direct link to User Experience Metrics" title="Direct link to User Experience Metrics" translate="no">​</a></h3>
+<p>Evaluating human-robot interaction quality:</p>
+<ul>
+<li class=""><strong>Response Time</strong>: Time from command to action initiation</li>
+<li class=""><strong>Success Rate</strong>: Percentage of commands successfully executed</li>
+<li class=""><strong>User Satisfaction</strong>: Subjective measures of interaction quality</li>
+<li class=""><strong>Learnability</strong>: Ease of learning to interact with the system</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="practical-applications">Practical Applications<a href="#practical-applications" class="hash-link" aria-label="Direct link to Practical Applications" title="Direct link to Practical Applications" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="household-robots">Household Robots<a href="#household-robots" class="hash-link" aria-label="Direct link to Household Robots" title="Direct link to Household Robots" translate="no">​</a></h3>
+<p>Command mapping in domestic environments:</p>
+<ul>
+<li class=""><strong>Cleaning Commands</strong>: &quot;Clean the kitchen counter&quot;</li>
+<li class=""><strong>Organization Commands</strong>: &quot;Put the books on the shelf&quot;</li>
+<li class=""><strong>Transportation Commands</strong>: &quot;Bring me the water bottle&quot;</li>
+<li class=""><strong>Monitoring Commands</strong>: &quot;Check if the door is locked&quot;</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="industrial-applications">Industrial Applications<a href="#industrial-applications" class="hash-link" aria-label="Direct link to Industrial Applications" title="Direct link to Industrial Applications" translate="no">​</a></h3>
+<p>Command mapping in industrial settings:</p>
+<ul>
+<li class=""><strong>Equipment Control</strong>: &quot;Start the conveyor belt&quot;</li>
+<li class=""><strong>Inspection Commands</strong>: &quot;Check the assembly quality&quot;</li>
+<li class=""><strong>Material Handling</strong>: &quot;Move the widget to station 3&quot;</li>
+<li class=""><strong>Maintenance Commands</strong>: &quot;Inspect the machine status&quot;</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="service-robotics">Service Robotics<a href="#service-robotics" class="hash-link" aria-label="Direct link to Service Robotics" title="Direct link to Service Robotics" translate="no">​</a></h3>
+<p>Command mapping in service applications:</p>
+<ul>
+<li class=""><strong>Customer Service</strong>: &quot;Help me find the restroom&quot;</li>
+<li class=""><strong>Information Retrieval</strong>: &quot;Tell me about today&#x27;s specials&quot;</li>
+<li class=""><strong>Guidance Commands</strong>: &quot;Lead the customer to table 5&quot;</li>
+<li class=""><strong>Entertainment</strong>: &quot;Perform a dance routine&quot;</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="future-directions">Future Directions<a href="#future-directions" class="hash-link" aria-label="Direct link to Future Directions" title="Direct link to Future Directions" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="enhanced-naturalness">Enhanced Naturalness<a href="#enhanced-naturalness" class="hash-link" aria-label="Direct link to Enhanced Naturalness" title="Direct link to Enhanced Naturalness" translate="no">​</a></h3>
+<p>Making command mapping more natural and intuitive:</p>
+<ul>
+<li class=""><strong>Conversational Mapping</strong>: Handling multi-turn command sequences</li>
+<li class=""><strong>Proactive Understanding</strong>: Anticipating user needs</li>
+<li class=""><strong>Personalization</strong>: Adapting to individual users and preferences</li>
+<li class=""><strong>Emotional Sensitivity</strong>: Responding to emotional context</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="improved-robustness">Improved Robustness<a href="#improved-robustness" class="hash-link" aria-label="Direct link to Improved Robustness" title="Direct link to Improved Robustness" translate="no">​</a></h3>
+<p>Enhancing reliability and safety:</p>
+<ul>
+<li class=""><strong>Adversarial Robustness</strong>: Resisting intentional misdirection</li>
+<li class=""><strong>Context Awareness</strong>: Deeper understanding of environmental context</li>
+<li class=""><strong>Multi-Modal Integration</strong>: Better integration with other sensory inputs</li>
+<li class=""><strong>Self-Improvement</strong>: Learning from interaction to improve over time</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="summary">Summary<a href="#summary" class="hash-link" aria-label="Direct link to Summary" title="Direct link to Summary" translate="no">​</a></h2>
+<p>Command mapping is a critical component of voice-to-action pipelines in VLA systems, requiring sophisticated processing to translate natural language into executable robot actions. The integration with visual context in VLA systems significantly enhances the accuracy and robustness of command mapping, enabling more natural and reliable human-robot interaction. The challenges of ambiguity, variation, and real-time processing require careful consideration of both technical approaches and evaluation methodologies.</p></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/jallaluddin/frontend-book/tree/main/website/docs/module4/chapter2-voice-to-action/command-mapping.mdx" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/speech-recognition"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Speech Recognition Concepts</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/pipeline-architectures"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Pipeline Architectures</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#overview-of-command-mapping" class="table-of-contents__link toc-highlight">Overview of Command Mapping</a><ul><li><a href="#from-language-to-action" class="table-of-contents__link toc-highlight">From Language to Action</a></li><li><a href="#role-in-vla-systems" class="table-of-contents__link toc-highlight">Role in VLA Systems</a></li></ul></li><li><a href="#command-understanding" class="table-of-contents__link toc-highlight">Command Understanding</a><ul><li><a href="#intent-classification" class="table-of-contents__link toc-highlight">Intent Classification</a></li><li><a href="#semantic-parsing" class="table-of-contents__link toc-highlight">Semantic Parsing</a></li><li><a href="#entity-recognition" class="table-of-contents__link toc-highlight">Entity Recognition</a></li><li><a href="#spatial-reasoning" class="table-of-contents__link toc-highlight">Spatial Reasoning</a></li></ul></li><li><a href="#mapping-strategies" class="table-of-contents__link toc-highlight">Mapping Strategies</a><ul><li><a href="#rule-based-mapping" class="table-of-contents__link toc-highlight">Rule-Based Mapping</a></li><li><a href="#learning-based-mapping" class="table-of-contents__link toc-highlight">Learning-Based Mapping</a></li><li><a href="#hybrid-approaches" class="table-of-contents__link toc-highlight">Hybrid Approaches</a></li></ul></li><li><a href="#integration-with-visual-context" class="table-of-contents__link toc-highlight">Integration with Visual Context</a><ul><li><a href="#object-grounding" class="table-of-contents__link toc-highlight">Object Grounding</a></li><li><a href="#spatial-grounding" class="table-of-contents__link toc-highlight">Spatial Grounding</a></li><li><a href="#action-feasibility" class="table-of-contents__link toc-highlight">Action Feasibility</a></li><li><a href="#state-verification" class="table-of-contents__link toc-highlight">State Verification</a></li></ul></li><li><a href="#technical-implementation" class="table-of-contents__link toc-highlight">Technical Implementation</a><ul><li><a href="#knowledge-representation" class="table-of-contents__link toc-highlight">Knowledge Representation</a></li><li><a href="#planning-integration" class="table-of-contents__link toc-highlight">Planning Integration</a></li><li><a href="#execution-framework" class="table-of-contents__link toc-highlight">Execution Framework</a></li><li><a href="#confidence-assessment" class="table-of-contents__link toc-highlight">Confidence Assessment</a></li></ul></li><li><a href="#challenges-and-solutions" class="table-of-contents__link toc-highlight">Challenges and Solutions</a><ul><li><a href="#ambiguity-resolution" class="table-of-contents__link toc-highlight">Ambiguity Resolution</a></li><li><a href="#variation-handling" class="table-of-contents__link toc-highlight">Variation Handling</a></li><li><a href="#robustness-requirements" class="table-of-contents__link toc-highlight">Robustness Requirements</a></li><li><a href="#real-time-processing" class="table-of-contents__link toc-highlight">Real-Time Processing</a></li></ul></li><li><a href="#evaluation-and-validation" class="table-of-contents__link toc-highlight">Evaluation and Validation</a><ul><li><a href="#accuracy-metrics" class="table-of-contents__link toc-highlight">Accuracy Metrics</a></li><li><a href="#robustness-metrics" class="table-of-contents__link toc-highlight">Robustness Metrics</a></li><li><a href="#user-experience-metrics" class="table-of-contents__link toc-highlight">User Experience Metrics</a></li></ul></li><li><a href="#practical-applications" class="table-of-contents__link toc-highlight">Practical Applications</a><ul><li><a href="#household-robots" class="table-of-contents__link toc-highlight">Household Robots</a></li><li><a href="#industrial-applications" class="table-of-contents__link toc-highlight">Industrial Applications</a></li><li><a href="#service-robotics" class="table-of-contents__link toc-highlight">Service Robotics</a></li></ul></li><li><a href="#future-directions" class="table-of-contents__link toc-highlight">Future Directions</a><ul><li><a href="#enhanced-naturalness" class="table-of-contents__link toc-highlight">Enhanced Naturalness</a></li><li><a href="#improved-robustness" class="table-of-contents__link toc-highlight">Improved Robustness</a></li></ul></li><li><a href="#summary" class="table-of-contents__link toc-highlight">Summary</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Modules</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/ros2-fundamentals">Introduction to ROS 2</a></li><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/rclpy-ai-control">AI-to-Robot Control</a></li><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/humanoid-urdf">Humanoid Modeling</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://docs.ros.org/en/humble/" target="_blank" rel="noopener noreferrer" class="footer__link-item">ROS 2 Docs<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://docusaurus.io" target="_blank" rel="noopener noreferrer" class="footer__link-item">Docusaurus<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/blog">Blog</a></li><li class="footer__item"><a href="https://github.com/jallaluddin/frontend-book" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Physical AI & Humanoid Robotics Education. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>

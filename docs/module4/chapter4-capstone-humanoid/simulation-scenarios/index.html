@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-module4/chapter4-capstone-humanoid/simulation-scenarios" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">Simulation Scenarios | Physical AI &amp; Humanoid Robotics</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Simulation Scenarios | Physical AI &amp; Humanoid Robotics"><meta data-rh="true" name="description" content="This section explores the simulation scenarios used to develop, test, and validate the integrated Vision-Language-Action (VLA) autonomous humanoid system. Simulation provides a safe, controllable, and cost-effective environment for testing complex humanoid behaviors before deploying on physical robots."><meta data-rh="true" property="og:description" content="This section explores the simulation scenarios used to develop, test, and validate the integrated Vision-Language-Action (VLA) autonomous humanoid system. Simulation provides a safe, controllable, and cost-effective environment for testing complex humanoid behaviors before deploying on physical robots."><link data-rh="true" rel="icon" href="/physical-ai-humanoid-robotics-/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios"><link data-rh="true" rel="alternate" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios" hreflang="en"><link data-rh="true" rel="alternate" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Simulation Scenarios","item":"https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios"}]}</script><link rel="alternate" type="application/rss+xml" href="/physical-ai-humanoid-robotics-/blog/rss.xml" title="Physical AI &amp; Humanoid Robotics RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/physical-ai-humanoid-robotics-/blog/atom.xml" title="Physical AI &amp; Humanoid Robotics Atom Feed"><link rel="stylesheet" href="/physical-ai-humanoid-robotics-/assets/css/styles.9c53a5ce.css">
+<script src="/physical-ai-humanoid-robotics-/assets/js/runtime~main.95619c4d.js" defer="defer"></script>
+<script src="/physical-ai-humanoid-robotics-/assets/js/main.c9a64bee.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/physical-ai-humanoid-robotics-/img/logo.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/physical-ai-humanoid-robotics-/"><div class="navbar__logo"><img src="/physical-ai-humanoid-robotics-/img/logo.svg" alt="Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/physical-ai-humanoid-robotics-/img/logo.svg" alt="Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Physical AI &amp; Robotics</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/physical-ai-humanoid-robotics-/docs/intro">Modules</a><a class="navbar__item navbar__link" href="/physical-ai-humanoid-robotics-/blog">Blog</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/jallaluddin/frontend-book" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/physical-ai-humanoid-robotics-/docs/intro"><span title="Physical AI &amp; Humanoid Robotics" class="linkLabel_WmDU">Physical AI &amp; Humanoid Robotics</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module-1/introduction"><span title="Module 1: The Robotic Nervous System (ROS 2)" class="categoryLinkLabel_W154">Module 1: The Robotic Nervous System (ROS 2)</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module2/"><span title="Module 2: Digital Twin Simulation (Gazebo &amp; Unity)" class="categoryLinkLabel_W154">Module 2: Digital Twin Simulation (Gazebo &amp; Unity)</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module3/"><span title="Module 3: AI-Robot Brain using NVIDIA Isaac™" class="categoryLinkLabel_W154">Module 3: AI-Robot Brain using NVIDIA Isaac™</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/physical-ai-humanoid-robotics-/docs/module4/"><span title="Module 4: Vision-Language-Action (VLA) Systems" class="categoryLinkLabel_W154">Module 4: Vision-Language-Action (VLA) Systems</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/"><span title="Module 4 - Vision-Language-Action (VLA) Systems" class="linkLabel_WmDU">Module 4 - Vision-Language-Action (VLA) Systems</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter1-vla-architecture/"><span title="Chapter 1: VLA Architecture Fundamentals" class="categoryLinkLabel_W154">Chapter 1: VLA Architecture Fundamentals</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/"><span title="Chapter 2: Voice-to-Action Pipelines" class="categoryLinkLabel_W154">Chapter 2: Voice-to-Action Pipelines</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter3-cognitive-planning/"><span title="Chapter 3: Cognitive Planning with LLMs" class="categoryLinkLabel_W154">Chapter 3: Cognitive Planning with LLMs</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/"><span title="Chapter 4: Capstone - Autonomous Humanoid System" class="categoryLinkLabel_W154">Chapter 4: Capstone - Autonomous Humanoid System</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/"><span title="Capstone: Autonomous Humanoid System" class="linkLabel_WmDU">Capstone: Autonomous Humanoid System</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/system-integration"><span title="System Integration" class="linkLabel_WmDU">System Integration</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios"><span title="Simulation Scenarios" class="linkLabel_WmDU">Simulation Scenarios</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics"><span title="Evaluation Metrics" class="linkLabel_WmDU">Evaluation Metrics</span></a></li></ul></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/glossary"><span title="VLA Systems Glossary" class="linkLabel_WmDU">VLA Systems Glossary</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/references"><span title="VLA Systems References" class="linkLabel_WmDU">VLA Systems References</span></a></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/physical-ai-humanoid-robotics-/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Module 4: Vision-Language-Action (VLA) Systems</span></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Chapter 4: Capstone - Autonomous Humanoid System</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Simulation Scenarios</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Simulation Scenarios</h1></header>
+<p>This section explores the simulation scenarios used to develop, test, and validate the integrated Vision-Language-Action (VLA) autonomous humanoid system. Simulation provides a safe, controllable, and cost-effective environment for testing complex humanoid behaviors before deploying on physical robots.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="simulation-environment-design">Simulation Environment Design<a href="#simulation-environment-design" class="hash-link" aria-label="Direct link to Simulation Environment Design" title="Direct link to Simulation Environment Design" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="physics-simulation">Physics Simulation<a href="#physics-simulation" class="hash-link" aria-label="Direct link to Physics Simulation" title="Direct link to Physics Simulation" translate="no">​</a></h3>
+<p>Creating realistic physical environments for humanoid testing:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="physics-engines">Physics Engines<a href="#physics-engines" class="hash-link" aria-label="Direct link to Physics Engines" title="Direct link to Physics Engines" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Gazebo</strong>: Popular robotics simulation with realistic physics</li>
+<li class=""><strong>Unity</strong>: Game engine adapted for robotics simulation</li>
+<li class=""><strong>Bullet Physics</strong>: Open-source physics engine for robotics</li>
+<li class=""><strong>MuJoCo</strong>: Advanced physics simulation for manipulation tasks</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="environment-modeling">Environment Modeling<a href="#environment-modeling" class="hash-link" aria-label="Direct link to Environment Modeling" title="Direct link to Environment Modeling" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>3D Scene Reconstruction</strong>: Accurate modeling of real-world environments</li>
+<li class=""><strong>Material Properties</strong>: Realistic friction, elasticity, and surface properties</li>
+<li class=""><strong>Dynamic Objects</strong>: Moving objects and changing environments</li>
+<li class=""><strong>Environmental Forces</strong>: Gravity, wind, and other physical forces</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="humanoid-robot-models">Humanoid Robot Models<a href="#humanoid-robot-models" class="hash-link" aria-label="Direct link to Humanoid Robot Models" title="Direct link to Humanoid Robot Models" translate="no">​</a></h3>
+<p>Accurate simulation of humanoid robot platforms:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="kinematic-models">Kinematic Models<a href="#kinematic-models" class="hash-link" aria-label="Direct link to Kinematic Models" title="Direct link to Kinematic Models" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Degrees of Freedom</strong>: Accurate modeling of joint configurations</li>
+<li class=""><strong>Link Properties</strong>: Mass, inertia, and geometric properties</li>
+<li class=""><strong>Joint Limits</strong>: Realistic joint angle and velocity constraints</li>
+<li class=""><strong>Actuator Models</strong>: Realistic actuator dynamics and limitations</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="dynamic-models">Dynamic Models<a href="#dynamic-models" class="hash-link" aria-label="Direct link to Dynamic Models" title="Direct link to Dynamic Models" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Mass Distribution</strong>: Accurate center of mass and inertia tensors</li>
+<li class=""><strong>Contact Modeling</strong>: Realistic contact and friction models</li>
+<li class=""><strong>Motor Dynamics</strong>: Modeling of motor and transmission dynamics</li>
+<li class=""><strong>Control Lag</strong>: Simulating real-world control delays</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="sensor-simulation">Sensor Simulation<a href="#sensor-simulation" class="hash-link" aria-label="Direct link to Sensor Simulation" title="Direct link to Sensor Simulation" translate="no">​</a></h3>
+<p>Simulating the various sensors used by humanoid robots:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="vision-sensors">Vision Sensors<a href="#vision-sensors" class="hash-link" aria-label="Direct link to Vision Sensors" title="Direct link to Vision Sensors" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>RGB Cameras</strong>: Color camera simulation with realistic noise</li>
+<li class=""><strong>Depth Cameras</strong>: Depth sensing with realistic error models</li>
+<li class=""><strong>Stereo Vision</strong>: Stereoscopic vision simulation</li>
+<li class=""><strong>Wide-Angle Cameras</strong>: Fish-eye and omnidirectional camera simulation</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="audio-sensors">Audio Sensors<a href="#audio-sensors" class="hash-link" aria-label="Direct link to Audio Sensors" title="Direct link to Audio Sensors" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Microphone Arrays</strong>: Directional microphone array simulation</li>
+<li class=""><strong>Acoustic Modeling</strong>: Room acoustics and sound propagation</li>
+<li class=""><strong>Noise Simulation</strong>: Background noise and reverberation</li>
+<li class=""><strong>Speaker Localization</strong>: Sound source localization in 3D space</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="proprioceptive-sensors">Proprioceptive Sensors<a href="#proprioceptive-sensors" class="hash-link" aria-label="Direct link to Proprioceptive Sensors" title="Direct link to Proprioceptive Sensors" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>IMU Simulation</strong>: Inertial measurement unit with drift and noise</li>
+<li class=""><strong>Force/Torque Sensors</strong>: Joint and fingertip force sensing</li>
+<li class=""><strong>Joint Encoders</strong>: Accurate position and velocity sensing</li>
+<li class=""><strong>Tactile Sensors</strong>: Touch sensing for manipulation tasks</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="scenario-development">Scenario Development<a href="#scenario-development" class="hash-link" aria-label="Direct link to Scenario Development" title="Direct link to Scenario Development" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="household-scenarios">Household Scenarios<a href="#household-scenarios" class="hash-link" aria-label="Direct link to Household Scenarios" title="Direct link to Household Scenarios" translate="no">​</a></h3>
+<p>Simulating domestic environments and tasks:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="kitchen-tasks">Kitchen Tasks<a href="#kitchen-tasks" class="hash-link" aria-label="Direct link to Kitchen Tasks" title="Direct link to Kitchen Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Food Preparation</strong>: Simulating cooking and food preparation tasks</li>
+<li class=""><strong>Dish Washing</strong>: Simulating dish washing and cleanup</li>
+<li class=""><strong>Refrigerator Management</strong>: Organizing and retrieving items from refrigerators</li>
+<li class=""><strong>Table Setting</strong>: Setting tables for meals and gatherings</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="living-room-tasks">Living Room Tasks<a href="#living-room-tasks" class="hash-link" aria-label="Direct link to Living Room Tasks" title="Direct link to Living Room Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Room Cleaning</strong>: Vacuuming, dusting, and organizing living spaces</li>
+<li class=""><strong>Entertainment Setup</strong>: Setting up and managing entertainment systems</li>
+<li class=""><strong>Pet Care</strong>: Feeding pets and cleaning pet areas</li>
+<li class=""><strong>Plant Care</strong>: Watering plants and basic gardening tasks</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="bedroom-tasks">Bedroom Tasks<a href="#bedroom-tasks" class="hash-link" aria-label="Direct link to Bedroom Tasks" title="Direct link to Bedroom Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Laundry Management</strong>: Sorting, folding, and putting away laundry</li>
+<li class=""><strong>Bed Making</strong>: Making beds and organizing bedroom spaces</li>
+<li class=""><strong>Clothing Organization</strong>: Organizing closets and drawers</li>
+<li class=""><strong>Nightstand Management</strong>: Organizing items on nightstands</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="industrial-scenarios">Industrial Scenarios<a href="#industrial-scenarios" class="hash-link" aria-label="Direct link to Industrial Scenarios" title="Direct link to Industrial Scenarios" translate="no">​</a></h3>
+<p>Simulating manufacturing and industrial environments:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="assembly-tasks">Assembly Tasks<a href="#assembly-tasks" class="hash-link" aria-label="Direct link to Assembly Tasks" title="Direct link to Assembly Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Component Assembly</strong>: Assembling electronic components</li>
+<li class=""><strong>Quality Inspection</strong>: Inspecting assembled products</li>
+<li class=""><strong>Tool Usage</strong>: Using tools for assembly and repair</li>
+<li class=""><strong>Part Handling</strong>: Handling and positioning components</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="logistics-tasks">Logistics Tasks<a href="#logistics-tasks" class="hash-link" aria-label="Direct link to Logistics Tasks" title="Direct link to Logistics Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Warehouse Navigation</strong>: Navigating complex warehouse environments</li>
+<li class=""><strong>Inventory Management</strong>: Managing and tracking inventory</li>
+<li class=""><strong>Picking and Packing</strong>: Picking items and preparing shipments</li>
+<li class=""><strong>Loading and Unloading</strong>: Loading/unloading trucks and containers</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="maintenance-tasks">Maintenance Tasks<a href="#maintenance-tasks" class="hash-link" aria-label="Direct link to Maintenance Tasks" title="Direct link to Maintenance Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Equipment Inspection</strong>: Inspecting equipment for maintenance</li>
+<li class=""><strong>Part Replacement</strong>: Replacing worn or damaged components</li>
+<li class=""><strong>Lubrication Tasks</strong>: Applying lubricants to mechanical parts</li>
+<li class=""><strong>Calibration Tasks</strong>: Calibrating sensors and equipment</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="healthcare-scenarios">Healthcare Scenarios<a href="#healthcare-scenarios" class="hash-link" aria-label="Direct link to Healthcare Scenarios" title="Direct link to Healthcare Scenarios" translate="no">​</a></h3>
+<p>Simulating healthcare environments and tasks:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="hospital-tasks">Hospital Tasks<a href="#hospital-tasks" class="hash-link" aria-label="Direct link to Hospital Tasks" title="Direct link to Hospital Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Patient Monitoring</strong>: Monitoring patient vital signs and status</li>
+<li class=""><strong>Medication Delivery</strong>: Delivering medications to patients</li>
+<li class=""><strong>Equipment Transport</strong>: Moving medical equipment between locations</li>
+<li class=""><strong>Room Preparation</strong>: Preparing hospital rooms for patients</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="elder-care">Elder Care<a href="#elder-care" class="hash-link" aria-label="Direct link to Elder Care" title="Direct link to Elder Care" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Daily Living Assistance</strong>: Assisting with daily living activities</li>
+<li class=""><strong>Medication Reminders</strong>: Providing medication reminders and tracking</li>
+<li class=""><strong>Meal Assistance</strong>: Assisting with meal preparation and serving</li>
+<li class=""><strong>Exercise Assistance</strong>: Assisting with exercise and mobility</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="educational-scenarios">Educational Scenarios<a href="#educational-scenarios" class="hash-link" aria-label="Direct link to Educational Scenarios" title="Direct link to Educational Scenarios" translate="no">​</a></h3>
+<p>Simulating educational and research environments:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="laboratory-tasks">Laboratory Tasks<a href="#laboratory-tasks" class="hash-link" aria-label="Direct link to Laboratory Tasks" title="Direct link to Laboratory Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Experiment Setup</strong>: Setting up scientific experiments</li>
+<li class=""><strong>Sample Handling</strong>: Handling and organizing laboratory samples</li>
+<li class=""><strong>Equipment Operation</strong>: Operating laboratory equipment safely</li>
+<li class=""><strong>Data Collection</strong>: Collecting and recording experimental data</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="classroom-tasks">Classroom Tasks<a href="#classroom-tasks" class="hash-link" aria-label="Direct link to Classroom Tasks" title="Direct link to Classroom Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Teaching Assistance</strong>: Assisting with teaching activities</li>
+<li class=""><strong>Student Interaction</strong>: Interacting with students naturally</li>
+<li class=""><strong>Material Distribution</strong>: Distributing educational materials</li>
+<li class=""><strong>Classroom Management</strong>: Managing classroom organization</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vla-integration-scenarios">VLA Integration Scenarios<a href="#vla-integration-scenarios" class="hash-link" aria-label="Direct link to VLA Integration Scenarios" title="Direct link to VLA Integration Scenarios" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="voice-command-scenarios">Voice Command Scenarios<a href="#voice-command-scenarios" class="hash-link" aria-label="Direct link to Voice Command Scenarios" title="Direct link to Voice Command Scenarios" translate="no">​</a></h3>
+<p>Testing voice-to-action pipeline integration:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="simple-commands">Simple Commands<a href="#simple-commands" class="hash-link" aria-label="Direct link to Simple Commands" title="Direct link to Simple Commands" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Navigation Commands</strong>: &quot;Go to the kitchen&quot; or &quot;Come here&quot;</li>
+<li class=""><strong>Object Manipulation</strong>: &quot;Pick up the red cup&quot; or &quot;Put the book down&quot;</li>
+<li class=""><strong>Simple Actions</strong>: &quot;Turn on the light&quot; or &quot;Close the door&quot;</li>
+<li class=""><strong>Basic Questions</strong>: &quot;What is this?&quot; or &quot;Where am I?&quot;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="complex-commands">Complex Commands<a href="#complex-commands" class="hash-link" aria-label="Direct link to Complex Commands" title="Direct link to Complex Commands" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Multi-Step Tasks</strong>: &quot;Go to the kitchen, get me a glass of water, and bring it to me&quot;</li>
+<li class=""><strong>Conditional Commands</strong>: &quot;If the door is open, close it; otherwise, wait&quot;</li>
+<li class=""><strong>Contextual Commands</strong>: &quot;Clean up the mess I made on the table&quot;</li>
+<li class=""><strong>Social Commands</strong>: &quot;Please wait while I finish my phone call&quot;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="ambiguous-commands">Ambiguous Commands<a href="#ambiguous-commands" class="hash-link" aria-label="Direct link to Ambiguous Commands" title="Direct link to Ambiguous Commands" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Referential Ambiguity</strong>: &quot;Pick up that cup&quot; when multiple cups are present</li>
+<li class=""><strong>Spatial Ambiguity</strong>: &quot;Move it there&quot; without clear spatial reference</li>
+<li class=""><strong>Action Ambiguity</strong>: &quot;Clean the room&quot; without specific instructions</li>
+<li class=""><strong>Context Dependency</strong>: Commands that require environmental context</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="vision-language-integration">Vision-Language Integration<a href="#vision-language-integration" class="hash-link" aria-label="Direct link to Vision-Language Integration" title="Direct link to Vision-Language Integration" translate="no">​</a></h3>
+<p>Testing the integration of visual perception with language understanding:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="object-recognition-tasks">Object Recognition Tasks<a href="#object-recognition-tasks" class="hash-link" aria-label="Direct link to Object Recognition Tasks" title="Direct link to Object Recognition Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Named Object Retrieval</strong>: &quot;Get me the blue mug from the shelf&quot;</li>
+<li class=""><strong>Descriptive Object Retrieval</strong>: &quot;Bring me the tall glass with flowers on it&quot;</li>
+<li class=""><strong>Relative Location Tasks</strong>: &quot;Hand me the book that&#x27;s next to the lamp&quot;</li>
+<li class=""><strong>Color-Based Selection</strong>: &quot;Give me the red apple, not the green one&quot;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="spatial-understanding-tasks">Spatial Understanding Tasks<a href="#spatial-understanding-tasks" class="hash-link" aria-label="Direct link to Spatial Understanding Tasks" title="Direct link to Spatial Understanding Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Navigation with Language</strong>: &quot;Go to the room with the big window&quot;</li>
+<li class=""><strong>Spatial Relationships</strong>: &quot;Put the pen inside the drawer&quot; or &quot;Place the book on top of the table&quot;</li>
+<li class=""><strong>Relative Positioning</strong>: &quot;Stand between the chair and the desk&quot;</li>
+<li class=""><strong>Path Following</strong>: &quot;Follow the yellow line on the floor&quot;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="scene-understanding-tasks">Scene Understanding Tasks<a href="#scene-understanding-tasks" class="hash-link" aria-label="Direct link to Scene Understanding Tasks" title="Direct link to Scene Understanding Tasks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Contextual Understanding</strong>: &quot;The kitchen is messy, please clean it up&quot;</li>
+<li class=""><strong>Activity Recognition</strong>: &quot;Help me cook dinner&quot; after recognizing cooking activity</li>
+<li class=""><strong>Social Scene Understanding</strong>: &quot;Don&#x27;t interrupt, they are having a conversation&quot;</li>
+<li class=""><strong>Goal Inference</strong>: &quot;They look tired, maybe offer to help with chores&quot;</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="cognitive-planning-scenarios">Cognitive Planning Scenarios<a href="#cognitive-planning-scenarios" class="hash-link" aria-label="Direct link to Cognitive Planning Scenarios" title="Direct link to Cognitive Planning Scenarios" translate="no">​</a></h3>
+<p>Testing LLM-based cognitive planning integration:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="task-decomposition">Task Decomposition<a href="#task-decomposition" class="hash-link" aria-label="Direct link to Task Decomposition" title="Direct link to Task Decomposition" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Complex Task Breakdown</strong>: &quot;Organize the office&quot; requiring multiple subtasks</li>
+<li class=""><strong>Sequential Planning</strong>: &quot;Prepare a sandwich&quot; with proper sequence</li>
+<li class=""><strong>Resource Management</strong>: &quot;Set the table for dinner&quot; managing multiple items</li>
+<li class=""><strong>Constraint Handling</strong>: &quot;Clean the room without disturbing the sleeping baby&quot;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="multi-step-reasoning">Multi-Step Reasoning<a href="#multi-step-reasoning" class="hash-link" aria-label="Direct link to Multi-Step Reasoning" title="Direct link to Multi-Step Reasoning" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Long-Horizon Planning</strong>: Tasks requiring extensive planning</li>
+<li class=""><strong>Contingency Planning</strong>: Planning for potential failures or obstacles</li>
+<li class=""><strong>Alternative Pathways</strong>: Multiple ways to achieve the same goal</li>
+<li class=""><strong>Dynamic Replanning</strong>: Adjusting plans based on new information</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="performance-evaluation-scenarios">Performance Evaluation Scenarios<a href="#performance-evaluation-scenarios" class="hash-link" aria-label="Direct link to Performance Evaluation Scenarios" title="Direct link to Performance Evaluation Scenarios" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="benchmark-scenarios">Benchmark Scenarios<a href="#benchmark-scenarios" class="hash-link" aria-label="Direct link to Benchmark Scenarios" title="Direct link to Benchmark Scenarios" translate="no">​</a></h3>
+<p>Standardized scenarios for performance comparison:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="navigation-benchmarks">Navigation Benchmarks<a href="#navigation-benchmarks" class="hash-link" aria-label="Direct link to Navigation Benchmarks" title="Direct link to Navigation Benchmarks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Maze Navigation</strong>: Navigating through complex maze-like environments</li>
+<li class=""><strong>Crowd Navigation</strong>: Navigating through crowds of people</li>
+<li class=""><strong>Dynamic Obstacle Avoidance</strong>: Avoiding moving obstacles in real-time</li>
+<li class=""><strong>Multi-Floor Navigation</strong>: Navigating between floors in buildings</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="manipulation-benchmarks">Manipulation Benchmarks<a href="#manipulation-benchmarks" class="hash-link" aria-label="Direct link to Manipulation Benchmarks" title="Direct link to Manipulation Benchmarks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Pick-and-Place</strong>: Picking objects and placing them in designated locations</li>
+<li class=""><strong>Assembly Tasks</strong>: Assembling simple objects from components</li>
+<li class=""><strong>Tool Use</strong>: Using tools to complete tasks</li>
+<li class=""><strong>Delicate Manipulation</strong>: Handling fragile or deformable objects</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="interaction-benchmarks">Interaction Benchmarks<a href="#interaction-benchmarks" class="hash-link" aria-label="Direct link to Interaction Benchmarks" title="Direct link to Interaction Benchmarks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Multi-Turn Dialogue</strong>: Engaging in extended conversations</li>
+<li class=""><strong>Collaborative Tasks</strong>: Working together with humans on tasks</li>
+<li class=""><strong>Social Interaction</strong>: Following social norms and etiquette</li>
+<li class=""><strong>Instruction Following</strong>: Following complex multi-step instructions</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="stress-testing-scenarios">Stress Testing Scenarios<a href="#stress-testing-scenarios" class="hash-link" aria-label="Direct link to Stress Testing Scenarios" title="Direct link to Stress Testing Scenarios" translate="no">​</a></h3>
+<p>Pushing the system to its limits:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="computational-stress">Computational Stress<a href="#computational-stress" class="hash-link" aria-label="Direct link to Computational Stress" title="Direct link to Computational Stress" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>High-Complexity Scenes</strong>: Environments with many objects and details</li>
+<li class=""><strong>Concurrent Task Execution</strong>: Multiple tasks running simultaneously</li>
+<li class=""><strong>Real-Time Pressure</strong>: Tasks with strict timing constraints</li>
+<li class=""><strong>Resource Competition</strong>: Multiple subsystems competing for resources</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="environmental-stress">Environmental Stress<a href="#environmental-stress" class="hash-link" aria-label="Direct link to Environmental Stress" title="Direct link to Environmental Stress" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Poor Lighting</strong>: Operating in dimly lit or backlit conditions</li>
+<li class=""><strong>Noisy Environments</strong>: Operating with high acoustic noise</li>
+<li class=""><strong>Cluttered Spaces</strong>: Operating in highly cluttered environments</li>
+<li class=""><strong>Dynamic Environments</strong>: Environments changing during task execution</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-stress">User Stress<a href="#user-stress" class="hash-link" aria-label="Direct link to User Stress" title="Direct link to User Stress" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Aggressive Users</strong>: Interacting with impatient or aggressive users</li>
+<li class=""><strong>Malicious Commands</strong>: Handling intentionally confusing or harmful commands</li>
+<li class=""><strong>Language Variations</strong>: Handling different accents, dialects, and languages</li>
+<li class=""><strong>Uncooperative Interaction</strong>: Dealing with uncooperative users</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="safety-and-validation-scenarios">Safety and Validation Scenarios<a href="#safety-and-validation-scenarios" class="hash-link" aria-label="Direct link to Safety and Validation Scenarios" title="Direct link to Safety and Validation Scenarios" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="safety-testing">Safety Testing<a href="#safety-testing" class="hash-link" aria-label="Direct link to Safety Testing" title="Direct link to Safety Testing" translate="no">​</a></h3>
+<p>Ensuring safe operation in various scenarios:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="collision-avoidance">Collision Avoidance<a href="#collision-avoidance" class="hash-link" aria-label="Direct link to Collision Avoidance" title="Direct link to Collision Avoidance" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Human Collision Avoidance</strong>: Avoiding collisions with humans</li>
+<li class=""><strong>Object Collision Avoidance</strong>: Avoiding collisions with objects</li>
+<li class=""><strong>Self-Collision Avoidance</strong>: Avoiding collisions with own limbs</li>
+<li class=""><strong>Dynamic Obstacle Avoidance</strong>: Avoiding moving obstacles</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="emergency-scenarios">Emergency Scenarios<a href="#emergency-scenarios" class="hash-link" aria-label="Direct link to Emergency Scenarios" title="Direct link to Emergency Scenarios" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Emergency Stop</strong>: Responding appropriately to emergency stops</li>
+<li class=""><strong>System Failure</strong>: Handling component failures gracefully</li>
+<li class=""><strong>Unsafe Conditions</strong>: Detecting and avoiding unsafe situations</li>
+<li class=""><strong>Human Distress</strong>: Recognizing and responding to human distress</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="validation-scenarios">Validation Scenarios<a href="#validation-scenarios" class="hash-link" aria-label="Direct link to Validation Scenarios" title="Direct link to Validation Scenarios" translate="no">​</a></h3>
+<p>Comprehensive validation of system behavior:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="correctness-validation">Correctness Validation<a href="#correctness-validation" class="hash-link" aria-label="Direct link to Correctness Validation" title="Direct link to Correctness Validation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Functionality Verification</strong>: Ensuring all functions work correctly</li>
+<li class=""><strong>Requirement Validation</strong>: Validating against system requirements</li>
+<li class=""><strong>Safety Validation</strong>: Ensuring safety requirements are met</li>
+<li class=""><strong>Performance Validation</strong>: Validating performance requirements</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="robustness-validation">Robustness Validation<a href="#robustness-validation" class="hash-link" aria-label="Direct link to Robustness Validation" title="Direct link to Robustness Validation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Failure Mode Testing</strong>: Testing system behavior during failures</li>
+<li class=""><strong>Boundary Condition Testing</strong>: Testing at system limits</li>
+<li class=""><strong>Variation Testing</strong>: Testing with varied inputs and conditions</li>
+<li class=""><strong>Longevity Testing</strong>: Testing system behavior over extended periods</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="learning-and-adaptation-scenarios">Learning and Adaptation Scenarios<a href="#learning-and-adaptation-scenarios" class="hash-link" aria-label="Direct link to Learning and Adaptation Scenarios" title="Direct link to Learning and Adaptation Scenarios" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="skill-learning-scenarios">Skill Learning Scenarios<a href="#skill-learning-scenarios" class="hash-link" aria-label="Direct link to Skill Learning Scenarios" title="Direct link to Skill Learning Scenarios" translate="no">​</a></h3>
+<p>Testing the system&#x27;s ability to learn new skills:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="imitation-learning">Imitation Learning<a href="#imitation-learning" class="hash-link" aria-label="Direct link to Imitation Learning" title="Direct link to Imitation Learning" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Demonstration Learning</strong>: Learning tasks through human demonstration</li>
+<li class=""><strong>Video Learning</strong>: Learning from video examples</li>
+<li class=""><strong>Kinesthetic Teaching</strong>: Learning through physical guidance</li>
+<li class=""><strong>Teleoperation Learning</strong>: Learning from teleoperated demonstrations</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="reinforcement-learning">Reinforcement Learning<a href="#reinforcement-learning" class="hash-link" aria-label="Direct link to Reinforcement Learning" title="Direct link to Reinforcement Learning" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Trial-and-Error Learning</strong>: Learning through interaction and reward</li>
+<li class=""><strong>Sim-to-Real Transfer</strong>: Transferring learning from simulation to reality</li>
+<li class=""><strong>Curriculum Learning</strong>: Learning in structured progression</li>
+<li class=""><strong>Multi-Task Learning</strong>: Learning multiple related tasks</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="adaptation-scenarios">Adaptation Scenarios<a href="#adaptation-scenarios" class="hash-link" aria-label="Direct link to Adaptation Scenarios" title="Direct link to Adaptation Scenarios" translate="no">​</a></h3>
+<p>Testing the system&#x27;s ability to adapt to new situations:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="environment-adaptation">Environment Adaptation<a href="#environment-adaptation" class="hash-link" aria-label="Direct link to Environment Adaptation" title="Direct link to Environment Adaptation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>New Environments</strong>: Adapting to previously unseen environments</li>
+<li class=""><strong>Layout Changes</strong>: Adapting to changes in familiar environments</li>
+<li class=""><strong>Object Variations</strong>: Adapting to new object appearances or properties</li>
+<li class=""><strong>Lighting Changes</strong>: Adapting to different lighting conditions</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-adaptation">User Adaptation<a href="#user-adaptation" class="hash-link" aria-label="Direct link to User Adaptation" title="Direct link to User Adaptation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Individual Preferences</strong>: Adapting to individual user preferences</li>
+<li class=""><strong>Interaction Styles</strong>: Adapting to different interaction styles</li>
+<li class=""><strong>Capability Recognition</strong>: Recognizing and adapting to user capabilities</li>
+<li class=""><strong>Cultural Adaptation</strong>: Adapting to different cultural norms</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="evaluation-metrics">Evaluation Metrics<a href="#evaluation-metrics" class="hash-link" aria-label="Direct link to Evaluation Metrics" title="Direct link to Evaluation Metrics" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="task-performance-metrics">Task Performance Metrics<a href="#task-performance-metrics" class="hash-link" aria-label="Direct link to Task Performance Metrics" title="Direct link to Task Performance Metrics" translate="no">​</a></h3>
+<p>Measuring success in simulation scenarios:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="success-rates">Success Rates<a href="#success-rates" class="hash-link" aria-label="Direct link to Success Rates" title="Direct link to Success Rates" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Task Completion Rate</strong>: Percentage of tasks completed successfully</li>
+<li class=""><strong>Command Understanding Rate</strong>: Percentage of commands correctly interpreted</li>
+<li class=""><strong>Navigation Success Rate</strong>: Percentage of navigation tasks completed</li>
+<li class=""><strong>Manipulation Success Rate</strong>: Percentage of manipulation tasks completed</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="quality-metrics">Quality Metrics<a href="#quality-metrics" class="hash-link" aria-label="Direct link to Quality Metrics" title="Direct link to Quality Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Execution Quality</strong>: Quality of task execution</li>
+<li class=""><strong>Efficiency</strong>: Efficiency of task completion</li>
+<li class=""><strong>Safety Score</strong>: Safety performance during task execution</li>
+<li class=""><strong>User Satisfaction</strong>: Simulated user satisfaction ratings</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="system-performance-metrics">System Performance Metrics<a href="#system-performance-metrics" class="hash-link" aria-label="Direct link to System Performance Metrics" title="Direct link to System Performance Metrics" translate="no">​</a></h3>
+<p>Measuring overall system performance:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="computational-performance">Computational Performance<a href="#computational-performance" class="hash-link" aria-label="Direct link to Computational Performance" title="Direct link to Computational Performance" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Processing Time</strong>: Time taken for various processing tasks</li>
+<li class=""><strong>Resource Usage</strong>: CPU, memory, and power consumption</li>
+<li class=""><strong>Communication Overhead</strong>: Network and inter-process communication</li>
+<li class=""><strong>Real-Time Performance</strong>: Meeting real-time constraints</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="integration-metrics">Integration Metrics<a href="#integration-metrics" class="hash-link" aria-label="Direct link to Integration Metrics" title="Direct link to Integration Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Component Coordination</strong>: Effectiveness of component coordination</li>
+<li class=""><strong>Information Flow</strong>: Quality of information flow between components</li>
+<li class=""><strong>System Stability</strong>: Overall system stability during operation</li>
+<li class=""><strong>Error Recovery</strong>: Effectiveness of error recovery mechanisms</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="future-simulation-trends">Future Simulation Trends<a href="#future-simulation-trends" class="hash-link" aria-label="Direct link to Future Simulation Trends" title="Direct link to Future Simulation Trends" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="advanced-simulation-technologies">Advanced Simulation Technologies<a href="#advanced-simulation-technologies" class="hash-link" aria-label="Direct link to Advanced Simulation Technologies" title="Direct link to Advanced Simulation Technologies" translate="no">​</a></h3>
+<p>Emerging technologies for humanoid simulation:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="photorealistic-simulation">Photorealistic Simulation<a href="#photorealistic-simulation" class="hash-link" aria-label="Direct link to Photorealistic Simulation" title="Direct link to Photorealistic Simulation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Ray Tracing</strong>: Realistic lighting and shadow simulation</li>
+<li class=""><strong>Material Simulation</strong>: Accurate simulation of material properties</li>
+<li class=""><strong>Environmental Effects</strong>: Realistic simulation of environmental effects</li>
+<li class=""><strong>Human Appearance</strong>: Realistic simulation of human appearance and behavior</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="physically-accurate-simulation">Physically Accurate Simulation<a href="#physically-accurate-simulation" class="hash-link" aria-label="Direct link to Physically Accurate Simulation" title="Direct link to Physically Accurate Simulation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Fluid Dynamics</strong>: Simulation of liquids and gases</li>
+<li class=""><strong>Flexible Body Dynamics</strong>: Simulation of deformable objects</li>
+<li class=""><strong>Multi-Physics Simulation</strong>: Combined simulation of multiple physical phenomena</li>
+<li class=""><strong>Quantum Effects</strong>: Simulation of quantum-scale effects for sensors</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ai-enhanced-simulation">AI-Enhanced Simulation<a href="#ai-enhanced-simulation" class="hash-link" aria-label="Direct link to AI-Enhanced Simulation" title="Direct link to AI-Enhanced Simulation" translate="no">​</a></h3>
+<p>Using AI to improve simulation:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="procedural-generation">Procedural Generation<a href="#procedural-generation" class="hash-link" aria-label="Direct link to Procedural Generation" title="Direct link to Procedural Generation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Environment Generation</strong>: Automatically generating diverse environments</li>
+<li class=""><strong>Scenario Generation</strong>: Automatically generating diverse scenarios</li>
+<li class=""><strong>Character Generation</strong>: Automatically generating diverse characters</li>
+<li class=""><strong>Object Generation</strong>: Automatically generating diverse objects</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="adaptive-simulation">Adaptive Simulation<a href="#adaptive-simulation" class="hash-link" aria-label="Direct link to Adaptive Simulation" title="Direct link to Adaptive Simulation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Difficulty Scaling</strong>: Adjusting simulation difficulty based on performance</li>
+<li class=""><strong>Learning Scenarios</strong>: Generating scenarios that promote learning</li>
+<li class=""><strong>Personalized Training</strong>: Creating personalized training scenarios</li>
+<li class=""><strong>Emergent Complexity</strong>: Allowing complex behaviors to emerge naturally</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="best-practices">Best Practices<a href="#best-practices" class="hash-link" aria-label="Direct link to Best Practices" title="Direct link to Best Practices" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="scenario-design">Scenario Design<a href="#scenario-design" class="hash-link" aria-label="Direct link to Scenario Design" title="Direct link to Scenario Design" translate="no">​</a></h3>
+<p>Best practices for creating effective simulation scenarios:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="realism-vs-efficiency">Realism vs. Efficiency<a href="#realism-vs-efficiency" class="hash-link" aria-label="Direct link to Realism vs. Efficiency" title="Direct link to Realism vs. Efficiency" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Appropriate Detail</strong>: Balancing realism with computational efficiency</li>
+<li class=""><strong>Focused Complexity</strong>: Adding complexity only where it matters</li>
+<li class=""><strong>Modular Scenarios</strong>: Designing scenarios that can be combined</li>
+<li class=""><strong>Reusable Components</strong>: Creating reusable scenario components</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="comprehensive-coverage">Comprehensive Coverage<a href="#comprehensive-coverage" class="hash-link" aria-label="Direct link to Comprehensive Coverage" title="Direct link to Comprehensive Coverage" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Diverse Scenarios</strong>: Covering diverse situations and tasks</li>
+<li class=""><strong>Edge Cases</strong>: Including rare but important edge cases</li>
+<li class=""><strong>Progressive Difficulty</strong>: Scenarios that gradually increase in difficulty</li>
+<li class=""><strong>Regression Testing</strong>: Maintaining scenarios for regression testing</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="validation-approaches">Validation Approaches<a href="#validation-approaches" class="hash-link" aria-label="Direct link to Validation Approaches" title="Direct link to Validation Approaches" translate="no">​</a></h3>
+<p>Approaches for validating simulation scenarios:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="ground-truth-validation">Ground Truth Validation<a href="#ground-truth-validation" class="hash-link" aria-label="Direct link to Ground Truth Validation" title="Direct link to Ground Truth Validation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Known Outcomes</strong>: Scenarios with known correct outcomes</li>
+<li class=""><strong>Analytical Solutions</strong>: Scenarios with analytically solvable outcomes</li>
+<li class=""><strong>Benchmark Comparisons</strong>: Comparisons with established benchmarks</li>
+<li class=""><strong>Expert Validation</strong>: Validation by domain experts</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="real-world-correlation">Real-World Correlation<a href="#real-world-correlation" class="hash-link" aria-label="Direct link to Real-World Correlation" title="Direct link to Real-World Correlation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Reality Gap Analysis</strong>: Analyzing differences between sim and real</li>
+<li class=""><strong>Transfer Validation</strong>: Validating sim-to-real transfer</li>
+<li class=""><strong>Domain Randomization</strong>: Techniques to improve sim-to-real transfer</li>
+<li class=""><strong>Systematic Differences</strong>: Identifying and addressing systematic differences</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="summary">Summary<a href="#summary" class="hash-link" aria-label="Direct link to Summary" title="Direct link to Summary" translate="no">​</a></h2>
+<p>Simulation scenarios are essential for developing, testing, and validating integrated VLA humanoid systems. They provide safe, controlled environments for testing complex behaviors and pushing systems to their limits. Effective scenarios cover diverse situations, include appropriate evaluation metrics, and balance realism with computational efficiency. As simulation technology advances, scenarios will become more realistic and comprehensive, enabling better preparation for real-world deployment.</p></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/jallaluddin/frontend-book/tree/main/website/docs/module4/chapter4-capstone-humanoid/simulation-scenarios.mdx" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/system-integration"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">System Integration</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Evaluation Metrics</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#simulation-environment-design" class="table-of-contents__link toc-highlight">Simulation Environment Design</a><ul><li><a href="#physics-simulation" class="table-of-contents__link toc-highlight">Physics Simulation</a></li><li><a href="#humanoid-robot-models" class="table-of-contents__link toc-highlight">Humanoid Robot Models</a></li><li><a href="#sensor-simulation" class="table-of-contents__link toc-highlight">Sensor Simulation</a></li></ul></li><li><a href="#scenario-development" class="table-of-contents__link toc-highlight">Scenario Development</a><ul><li><a href="#household-scenarios" class="table-of-contents__link toc-highlight">Household Scenarios</a></li><li><a href="#industrial-scenarios" class="table-of-contents__link toc-highlight">Industrial Scenarios</a></li><li><a href="#healthcare-scenarios" class="table-of-contents__link toc-highlight">Healthcare Scenarios</a></li><li><a href="#educational-scenarios" class="table-of-contents__link toc-highlight">Educational Scenarios</a></li></ul></li><li><a href="#vla-integration-scenarios" class="table-of-contents__link toc-highlight">VLA Integration Scenarios</a><ul><li><a href="#voice-command-scenarios" class="table-of-contents__link toc-highlight">Voice Command Scenarios</a></li><li><a href="#vision-language-integration" class="table-of-contents__link toc-highlight">Vision-Language Integration</a></li><li><a href="#cognitive-planning-scenarios" class="table-of-contents__link toc-highlight">Cognitive Planning Scenarios</a></li></ul></li><li><a href="#performance-evaluation-scenarios" class="table-of-contents__link toc-highlight">Performance Evaluation Scenarios</a><ul><li><a href="#benchmark-scenarios" class="table-of-contents__link toc-highlight">Benchmark Scenarios</a></li><li><a href="#stress-testing-scenarios" class="table-of-contents__link toc-highlight">Stress Testing Scenarios</a></li></ul></li><li><a href="#safety-and-validation-scenarios" class="table-of-contents__link toc-highlight">Safety and Validation Scenarios</a><ul><li><a href="#safety-testing" class="table-of-contents__link toc-highlight">Safety Testing</a></li><li><a href="#validation-scenarios" class="table-of-contents__link toc-highlight">Validation Scenarios</a></li></ul></li><li><a href="#learning-and-adaptation-scenarios" class="table-of-contents__link toc-highlight">Learning and Adaptation Scenarios</a><ul><li><a href="#skill-learning-scenarios" class="table-of-contents__link toc-highlight">Skill Learning Scenarios</a></li><li><a href="#adaptation-scenarios" class="table-of-contents__link toc-highlight">Adaptation Scenarios</a></li></ul></li><li><a href="#evaluation-metrics" class="table-of-contents__link toc-highlight">Evaluation Metrics</a><ul><li><a href="#task-performance-metrics" class="table-of-contents__link toc-highlight">Task Performance Metrics</a></li><li><a href="#system-performance-metrics" class="table-of-contents__link toc-highlight">System Performance Metrics</a></li></ul></li><li><a href="#future-simulation-trends" class="table-of-contents__link toc-highlight">Future Simulation Trends</a><ul><li><a href="#advanced-simulation-technologies" class="table-of-contents__link toc-highlight">Advanced Simulation Technologies</a></li><li><a href="#ai-enhanced-simulation" class="table-of-contents__link toc-highlight">AI-Enhanced Simulation</a></li></ul></li><li><a href="#best-practices" class="table-of-contents__link toc-highlight">Best Practices</a><ul><li><a href="#scenario-design" class="table-of-contents__link toc-highlight">Scenario Design</a></li><li><a href="#validation-approaches" class="table-of-contents__link toc-highlight">Validation Approaches</a></li></ul></li><li><a href="#summary" class="table-of-contents__link toc-highlight">Summary</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Modules</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/ros2-fundamentals">Introduction to ROS 2</a></li><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/rclpy-ai-control">AI-to-Robot Control</a></li><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/humanoid-urdf">Humanoid Modeling</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://docs.ros.org/en/humble/" target="_blank" rel="noopener noreferrer" class="footer__link-item">ROS 2 Docs<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://docusaurus.io" target="_blank" rel="noopener noreferrer" class="footer__link-item">Docusaurus<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/blog">Blog</a></li><li class="footer__item"><a href="https://github.com/jallaluddin/frontend-book" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Physical AI & Humanoid Robotics Education. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>

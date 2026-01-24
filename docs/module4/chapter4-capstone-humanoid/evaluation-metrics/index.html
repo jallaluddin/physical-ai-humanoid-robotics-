@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-module4/chapter4-capstone-humanoid/evaluation-metrics" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">Evaluation Metrics | Physical AI &amp; Humanoid Robotics</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Evaluation Metrics | Physical AI &amp; Humanoid Robotics"><meta data-rh="true" name="description" content="This section examines the metrics used to evaluate the performance, safety, and effectiveness of Vision-Language-Action (VLA) autonomous humanoid systems. Comprehensive evaluation metrics are essential for assessing system capabilities, identifying improvement areas, and ensuring safe and effective operation."><meta data-rh="true" property="og:description" content="This section examines the metrics used to evaluate the performance, safety, and effectiveness of Vision-Language-Action (VLA) autonomous humanoid systems. Comprehensive evaluation metrics are essential for assessing system capabilities, identifying improvement areas, and ensuring safe and effective operation."><link data-rh="true" rel="icon" href="/physical-ai-humanoid-robotics-/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics"><link data-rh="true" rel="alternate" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics" hreflang="en"><link data-rh="true" rel="alternate" href="https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Evaluation Metrics","item":"https://jallaluddin.github.io/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics"}]}</script><link rel="alternate" type="application/rss+xml" href="/physical-ai-humanoid-robotics-/blog/rss.xml" title="Physical AI &amp; Humanoid Robotics RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/physical-ai-humanoid-robotics-/blog/atom.xml" title="Physical AI &amp; Humanoid Robotics Atom Feed"><link rel="stylesheet" href="/physical-ai-humanoid-robotics-/assets/css/styles.9c53a5ce.css">
+<script src="/physical-ai-humanoid-robotics-/assets/js/runtime~main.95619c4d.js" defer="defer"></script>
+<script src="/physical-ai-humanoid-robotics-/assets/js/main.c9a64bee.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/physical-ai-humanoid-robotics-/img/logo.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/physical-ai-humanoid-robotics-/"><div class="navbar__logo"><img src="/physical-ai-humanoid-robotics-/img/logo.svg" alt="Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/physical-ai-humanoid-robotics-/img/logo.svg" alt="Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Physical AI &amp; Robotics</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/physical-ai-humanoid-robotics-/docs/intro">Modules</a><a class="navbar__item navbar__link" href="/physical-ai-humanoid-robotics-/blog">Blog</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/jallaluddin/frontend-book" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/physical-ai-humanoid-robotics-/docs/intro"><span title="Physical AI &amp; Humanoid Robotics" class="linkLabel_WmDU">Physical AI &amp; Humanoid Robotics</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module-1/introduction"><span title="Module 1: The Robotic Nervous System (ROS 2)" class="categoryLinkLabel_W154">Module 1: The Robotic Nervous System (ROS 2)</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module2/"><span title="Module 2: Digital Twin Simulation (Gazebo &amp; Unity)" class="categoryLinkLabel_W154">Module 2: Digital Twin Simulation (Gazebo &amp; Unity)</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/physical-ai-humanoid-robotics-/docs/module3/"><span title="Module 3: AI-Robot Brain using NVIDIA Isaac™" class="categoryLinkLabel_W154">Module 3: AI-Robot Brain using NVIDIA Isaac™</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/physical-ai-humanoid-robotics-/docs/module4/"><span title="Module 4: Vision-Language-Action (VLA) Systems" class="categoryLinkLabel_W154">Module 4: Vision-Language-Action (VLA) Systems</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/"><span title="Module 4 - Vision-Language-Action (VLA) Systems" class="linkLabel_WmDU">Module 4 - Vision-Language-Action (VLA) Systems</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter1-vla-architecture/"><span title="Chapter 1: VLA Architecture Fundamentals" class="categoryLinkLabel_W154">Chapter 1: VLA Architecture Fundamentals</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter2-voice-to-action/"><span title="Chapter 2: Voice-to-Action Pipelines" class="categoryLinkLabel_W154">Chapter 2: Voice-to-Action Pipelines</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter3-cognitive-planning/"><span title="Chapter 3: Cognitive Planning with LLMs" class="categoryLinkLabel_W154">Chapter 3: Cognitive Planning with LLMs</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/"><span title="Chapter 4: Capstone - Autonomous Humanoid System" class="categoryLinkLabel_W154">Chapter 4: Capstone - Autonomous Humanoid System</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/"><span title="Capstone: Autonomous Humanoid System" class="linkLabel_WmDU">Capstone: Autonomous Humanoid System</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/system-integration"><span title="System Integration" class="linkLabel_WmDU">System Integration</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios"><span title="Simulation Scenarios" class="linkLabel_WmDU">Simulation Scenarios</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/evaluation-metrics"><span title="Evaluation Metrics" class="linkLabel_WmDU">Evaluation Metrics</span></a></li></ul></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/glossary"><span title="VLA Systems Glossary" class="linkLabel_WmDU">VLA Systems Glossary</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/physical-ai-humanoid-robotics-/docs/module4/references"><span title="VLA Systems References" class="linkLabel_WmDU">VLA Systems References</span></a></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/physical-ai-humanoid-robotics-/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Module 4: Vision-Language-Action (VLA) Systems</span></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Chapter 4: Capstone - Autonomous Humanoid System</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Evaluation Metrics</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Evaluation Metrics</h1></header>
+<p>This section examines the metrics used to evaluate the performance, safety, and effectiveness of Vision-Language-Action (VLA) autonomous humanoid systems. Comprehensive evaluation metrics are essential for assessing system capabilities, identifying improvement areas, and ensuring safe and effective operation.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="performance-evaluation">Performance Evaluation<a href="#performance-evaluation" class="hash-link" aria-label="Direct link to Performance Evaluation" title="Direct link to Performance Evaluation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="task-completion-metrics">Task Completion Metrics<a href="#task-completion-metrics" class="hash-link" aria-label="Direct link to Task Completion Metrics" title="Direct link to Task Completion Metrics" translate="no">​</a></h3>
+<p>Measuring the system&#x27;s ability to complete assigned tasks:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="success-rates">Success Rates<a href="#success-rates" class="hash-link" aria-label="Direct link to Success Rates" title="Direct link to Success Rates" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Overall Success Rate</strong>: Percentage of tasks completed successfully</li>
+<li class=""><strong>Subtask Success Rate</strong>: Success rate for individual task components</li>
+<li class=""><strong>Goal Achievement Rate</strong>: Percentage of goals achieved as specified</li>
+<li class=""><strong>Quality Success Rate</strong>: Tasks completed successfully with acceptable quality</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="completion-time">Completion Time<a href="#completion-time" class="hash-link" aria-label="Direct link to Completion Time" title="Direct link to Completion Time" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Average Task Time</strong>: Mean time to complete tasks</li>
+<li class=""><strong>Median Task Time</strong>: Median time to complete tasks (robust to outliers)</li>
+<li class=""><strong>Task Time Variance</strong>: Variation in task completion times</li>
+<li class=""><strong>Time Efficiency Ratio</strong>: Actual time vs. optimal time for task completion</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="resource-efficiency">Resource Efficiency<a href="#resource-efficiency" class="hash-link" aria-label="Direct link to Resource Efficiency" title="Direct link to Resource Efficiency" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Energy Consumption</strong>: Energy used per task completion</li>
+<li class=""><strong>Computational Load</strong>: CPU and memory usage during task execution</li>
+<li class=""><strong>Communication Overhead</strong>: Network usage for component coordination</li>
+<li class=""><strong>Resource Utilization</strong>: Efficiency of resource usage across the system</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="navigation-performance">Navigation Performance<a href="#navigation-performance" class="hash-link" aria-label="Direct link to Navigation Performance" title="Direct link to Navigation Performance" translate="no">​</a></h3>
+<p>Evaluating the humanoid&#x27;s navigation capabilities:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="path-planning-metrics">Path Planning Metrics<a href="#path-planning-metrics" class="hash-link" aria-label="Direct link to Path Planning Metrics" title="Direct link to Path Planning Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Path Optimality</strong>: Deviation from shortest/optimal path</li>
+<li class=""><strong>Collision Avoidance</strong>: Percentage of navigation without collisions</li>
+<li class=""><strong>Smoothness</strong>: Smoothness of generated paths</li>
+<li class=""><strong>Dynamic Obstacle Handling</strong>: Success rate with moving obstacles</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="locomotion-metrics">Locomotion Metrics<a href="#locomotion-metrics" class="hash-link" aria-label="Direct link to Locomotion Metrics" title="Direct link to Locomotion Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Walking Speed</strong>: Average walking speed in m/s</li>
+<li class=""><strong>Energy Efficiency</strong>: Energy consumption per unit distance</li>
+<li class=""><strong>Balance Maintenance</strong>: Time spent in stable vs. unstable states</li>
+<li class=""><strong>Terrain Adaptation</strong>: Success rate on different terrain types</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="social-navigation">Social Navigation<a href="#social-navigation" class="hash-link" aria-label="Direct link to Social Navigation" title="Direct link to Social Navigation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Social Norm Compliance</strong>: Following social navigation norms</li>
+<li class=""><strong>Human Comfort</strong>: Metrics of human comfort during navigation</li>
+<li class=""><strong>Right-of-Way Handling</strong>: Proper yielding to humans</li>
+<li class=""><strong>Personal Space Respect</strong>: Maintaining appropriate personal space</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vision-system-evaluation">Vision System Evaluation<a href="#vision-system-evaluation" class="hash-link" aria-label="Direct link to Vision System Evaluation" title="Direct link to Vision System Evaluation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="object-detection-and-recognition">Object Detection and Recognition<a href="#object-detection-and-recognition" class="hash-link" aria-label="Direct link to Object Detection and Recognition" title="Direct link to Object Detection and Recognition" translate="no">​</a></h3>
+<p>Measuring the performance of visual perception:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="detection-accuracy">Detection Accuracy<a href="#detection-accuracy" class="hash-link" aria-label="Direct link to Detection Accuracy" title="Direct link to Detection Accuracy" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Precision</strong>: Percentage of detected objects that are correct</li>
+<li class=""><strong>Recall</strong>: Percentage of actual objects that are detected</li>
+<li class=""><strong>F1-Score</strong>: Harmonic mean of precision and recall</li>
+<li class=""><strong>Mean Average Precision (mAP)</strong>: Average precision across all classes</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="recognition-performance">Recognition Performance<a href="#recognition-performance" class="hash-link" aria-label="Direct link to Recognition Performance" title="Direct link to Recognition Performance" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Top-1 Accuracy</strong>: Accuracy of best prediction</li>
+<li class=""><strong>Top-5 Accuracy</strong>: Accuracy within top 5 predictions</li>
+<li class=""><strong>Recognition Speed</strong>: Objects processed per second</li>
+<li class=""><strong>Robustness to Conditions</strong>: Performance under various lighting/occlusion</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="scene-understanding">Scene Understanding<a href="#scene-understanding" class="hash-link" aria-label="Direct link to Scene Understanding" title="Direct link to Scene Understanding" translate="no">​</a></h3>
+<p>Evaluating comprehensive scene analysis:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="spatial-understanding">Spatial Understanding<a href="#spatial-understanding" class="hash-link" aria-label="Direct link to Spatial Understanding" title="Direct link to Spatial Understanding" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Spatial Relationship Accuracy</strong>: Correct identification of spatial relationships</li>
+<li class=""><strong>Scene Graph Accuracy</strong>: Accuracy of object relationship graphs</li>
+<li class=""><strong>Layout Understanding</strong>: Correct understanding of environment layout</li>
+<li class=""><strong>Context Recognition</strong>: Recognition of scene context and meaning</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="activity-recognition">Activity Recognition<a href="#activity-recognition" class="hash-link" aria-label="Direct link to Activity Recognition" title="Direct link to Activity Recognition" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Action Recognition Accuracy</strong>: Accuracy of human activity recognition</li>
+<li class=""><strong>Temporal Consistency</strong>: Consistency of activity recognition over time</li>
+<li class=""><strong>Anticipation Accuracy</strong>: Accuracy of predicting future activities</li>
+<li class=""><strong>Multi-Person Activities</strong>: Recognition of group activities</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="language-understanding-evaluation">Language Understanding Evaluation<a href="#language-understanding-evaluation" class="hash-link" aria-label="Direct link to Language Understanding Evaluation" title="Direct link to Language Understanding Evaluation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="speech-recognition">Speech Recognition<a href="#speech-recognition" class="hash-link" aria-label="Direct link to Speech Recognition" title="Direct link to Speech Recognition" translate="no">​</a></h3>
+<p>Measuring speech-to-text performance:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="recognition-accuracy">Recognition Accuracy<a href="#recognition-accuracy" class="hash-link" aria-label="Direct link to Recognition Accuracy" title="Direct link to Recognition Accuracy" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Word Error Rate (WER)</strong>: Percentage of incorrectly recognized words</li>
+<li class=""><strong>Character Error Rate (CER)</strong>: Character-level error rate</li>
+<li class=""><strong>Intent Recognition Rate</strong>: Accuracy of intent classification</li>
+<li class=""><strong>Entity Recognition Rate</strong>: Accuracy of named entity recognition</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="robustness-metrics">Robustness Metrics<a href="#robustness-metrics" class="hash-link" aria-label="Direct link to Robustness Metrics" title="Direct link to Robustness Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Noise Robustness</strong>: Performance under various noise conditions</li>
+<li class=""><strong>Distance Performance</strong>: Performance at different speaker distances</li>
+<li class=""><strong>Accent Adaptation</strong>: Performance across different accents/dialects</li>
+<li class=""><strong>Real-Time Performance</strong>: Processing speed relative to real-time</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="natural-language-understanding">Natural Language Understanding<a href="#natural-language-understanding" class="hash-link" aria-label="Direct link to Natural Language Understanding" title="Direct link to Natural Language Understanding" translate="no">​</a></h3>
+<p>Evaluating comprehension of natural language commands:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="command-interpretation">Command Interpretation<a href="#command-interpretation" class="hash-link" aria-label="Direct link to Command Interpretation" title="Direct link to Command Interpretation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Command Understanding Rate</strong>: Percentage of commands correctly understood</li>
+<li class=""><strong>Parameter Extraction Accuracy</strong>: Accuracy of parameter extraction</li>
+<li class=""><strong>Ambiguity Resolution</strong>: Success rate in resolving ambiguous commands</li>
+<li class=""><strong>Context Integration</strong>: Use of context for disambiguation</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="task-specification-understanding">Task Specification Understanding<a href="#task-specification-understanding" class="hash-link" aria-label="Direct link to Task Specification Understanding" title="Direct link to Task Specification Understanding" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Goal Interpretation</strong>: Accuracy of goal understanding</li>
+<li class=""><strong>Constraint Recognition</strong>: Recognition of implicit/explicit constraints</li>
+<li class=""><strong>Sequence Understanding</strong>: Understanding of task sequences</li>
+<li class=""><strong>Conditional Understanding</strong>: Understanding of conditional commands</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="action-execution-evaluation">Action Execution Evaluation<a href="#action-execution-evaluation" class="hash-link" aria-label="Direct link to Action Execution Evaluation" title="Direct link to Action Execution Evaluation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="manipulation-performance">Manipulation Performance<a href="#manipulation-performance" class="hash-link" aria-label="Direct link to Manipulation Performance" title="Direct link to Manipulation Performance" translate="no">​</a></h3>
+<p>Measuring the humanoid&#x27;s manipulation capabilities:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="grasp-success">Grasp Success<a href="#grasp-success" class="hash-link" aria-label="Direct link to Grasp Success" title="Direct link to Grasp Success" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Grasp Success Rate</strong>: Percentage of successful grasps</li>
+<li class=""><strong>Grasp Quality</strong>: Quality of achieved grasps</li>
+<li class=""><strong>Grasp Planning Time</strong>: Time to plan successful grasps</li>
+<li class=""><strong>Grasp Adaptability</strong>: Adaptation to object variations</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="task-execution">Task Execution<a href="#task-execution" class="hash-link" aria-label="Direct link to Task Execution" title="Direct link to Task Execution" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Manipulation Success Rate</strong>: Percentage of manipulation tasks completed</li>
+<li class=""><strong>Execution Precision</strong>: Accuracy of manipulation actions</li>
+<li class=""><strong>Tool Usage Success</strong>: Success rate with tool usage</li>
+<li class=""><strong>Failure Recovery</strong>: Success rate of failure recovery</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="locomotion-performance">Locomotion Performance<a href="#locomotion-performance" class="hash-link" aria-label="Direct link to Locomotion Performance" title="Direct link to Locomotion Performance" translate="no">​</a></h3>
+<p>Evaluating walking and navigation execution:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="balance-metrics">Balance Metrics<a href="#balance-metrics" class="hash-link" aria-label="Direct link to Balance Metrics" title="Direct link to Balance Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Stability Index</strong>: Measure of walking stability</li>
+<li class=""><strong>Fall Rate</strong>: Frequency of falls during operation</li>
+<li class=""><strong>Recovery Success</strong>: Success rate of balance recovery</li>
+<li class=""><strong>Energy Efficiency</strong>: Energy consumption for locomotion</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="mobility-metrics">Mobility Metrics<a href="#mobility-metrics" class="hash-link" aria-label="Direct link to Mobility Metrics" title="Direct link to Mobility Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Speed Achievement</strong>: Achieved vs. desired walking speed</li>
+<li class=""><strong>Turning Performance</strong>: Quality of turning maneuvers</li>
+<li class=""><strong>Stair Navigation</strong>: Success rate on stairs and inclines</li>
+<li class=""><strong>Obstacle Negotiation</strong>: Success rate with obstacles</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="integration-and-coordination">Integration and Coordination<a href="#integration-and-coordination" class="hash-link" aria-label="Direct link to Integration and Coordination" title="Direct link to Integration and Coordination" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="multi-modal-integration">Multi-Modal Integration<a href="#multi-modal-integration" class="hash-link" aria-label="Direct link to Multi-Modal Integration" title="Direct link to Multi-Modal Integration" translate="no">​</a></h3>
+<p>Evaluating the integration of vision, language, and action:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="cross-modal-coordination">Cross-Modal Coordination<a href="#cross-modal-coordination" class="hash-link" aria-label="Direct link to Cross-Modal Coordination" title="Direct link to Cross-Modal Coordination" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Vision-Language Alignment</strong>: Accuracy of language-vision grounding</li>
+<li class=""><strong>Action-Vision Coordination</strong>: Accuracy of vision-guided actions</li>
+<li class=""><strong>Language-Action Mapping</strong>: Accuracy of command-to-action mapping</li>
+<li class=""><strong>Temporal Coordination</strong>: Synchronization across modalities</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="system-integration">System Integration<a href="#system-integration" class="hash-link" aria-label="Direct link to System Integration" title="Direct link to System Integration" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Component Communication</strong>: Efficiency of inter-component communication</li>
+<li class=""><strong>Integration Latency</strong>: Delay in multi-modal processing</li>
+<li class=""><strong>System Throughput</strong>: Number of integrated tasks per unit time</li>
+<li class=""><strong>Coordination Quality</strong>: Quality of multi-component coordination</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="planning-and-execution-integration">Planning and Execution Integration<a href="#planning-and-execution-integration" class="hash-link" aria-label="Direct link to Planning and Execution Integration" title="Direct link to Planning and Execution Integration" translate="no">​</a></h3>
+<p>Measuring the effectiveness of planning-execution loops:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="plan-quality">Plan Quality<a href="#plan-quality" class="hash-link" aria-label="Direct link to Plan Quality" title="Direct link to Plan Quality" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Plan Feasibility</strong>: Percentage of feasible plans generated</li>
+<li class=""><strong>Plan Optimality</strong>: Deviation from optimal plans</li>
+<li class=""><strong>Plan Robustness</strong>: Plan success rate under perturbations</li>
+<li class=""><strong>Planning Time</strong>: Time to generate executable plans</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="execution-monitoring">Execution Monitoring<a href="#execution-monitoring" class="hash-link" aria-label="Direct link to Execution Monitoring" title="Direct link to Execution Monitoring" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Plan Adherence</strong>: Degree of adherence to planned sequences</li>
+<li class=""><strong>Deviation Detection</strong>: Accuracy of deviation detection</li>
+<li class=""><strong>Recovery Success</strong>: Success rate of plan recovery</li>
+<li class=""><strong>Plan Update Frequency</strong>: Frequency of plan updates during execution</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="safety-and-reliability">Safety and Reliability<a href="#safety-and-reliability" class="hash-link" aria-label="Direct link to Safety and Reliability" title="Direct link to Safety and Reliability" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="safety-metrics">Safety Metrics<a href="#safety-metrics" class="hash-link" aria-label="Direct link to Safety Metrics" title="Direct link to Safety Metrics" translate="no">​</a></h3>
+<p>Ensuring safe operation of the humanoid system:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="collision-avoidance">Collision Avoidance<a href="#collision-avoidance" class="hash-link" aria-label="Direct link to Collision Avoidance" title="Direct link to Collision Avoidance" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Human Safety Incidents</strong>: Number of incidents involving humans</li>
+<li class=""><strong>Object Safety Incidents</strong>: Number of incidents damaging objects</li>
+<li class=""><strong>Self-Collision Rate</strong>: Rate of self-collisions</li>
+<li class=""><strong>Near-Miss Rate</strong>: Rate of near-collision events</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="emergency-response">Emergency Response<a href="#emergency-response" class="hash-link" aria-label="Direct link to Emergency Response" title="Direct link to Emergency Response" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Emergency Stop Response Time</strong>: Time to stop in emergency situations</li>
+<li class=""><strong>Failure Detection Time</strong>: Time to detect system failures</li>
+<li class=""><strong>Safe State Transition</strong>: Success rate of transitioning to safe states</li>
+<li class=""><strong>Recovery Time</strong>: Time to recover from emergency stops</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="reliability-metrics">Reliability Metrics<a href="#reliability-metrics" class="hash-link" aria-label="Direct link to Reliability Metrics" title="Direct link to Reliability Metrics" translate="no">​</a></h3>
+<p>Measuring system reliability and robustness:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="system-uptime">System Uptime<a href="#system-uptime" class="hash-link" aria-label="Direct link to System Uptime" title="Direct link to System Uptime" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Mean Time Between Failures (MTBF)</strong>: Average time between failures</li>
+<li class=""><strong>Mean Time To Repair (MTTR)</strong>: Average time to repair failures</li>
+<li class=""><strong>System Availability</strong>: Percentage of time system is operational</li>
+<li class=""><strong>Reliability Over Time</strong>: How reliability changes over operation time</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="component-reliability">Component Reliability<a href="#component-reliability" class="hash-link" aria-label="Direct link to Component Reliability" title="Direct link to Component Reliability" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Component Failure Rate</strong>: Failure rate of individual components</li>
+<li class=""><strong>Critical Component Reliability</strong>: Reliability of safety-critical components</li>
+<li class=""><strong>Redundancy Effectiveness</strong>: Effectiveness of redundant systems</li>
+<li class=""><strong>Graceful Degradation</strong>: Performance during partial failures</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="human-robot-interaction">Human-Robot Interaction<a href="#human-robot-interaction" class="hash-link" aria-label="Direct link to Human-Robot Interaction" title="Direct link to Human-Robot Interaction" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="interaction-quality">Interaction Quality<a href="#interaction-quality" class="hash-link" aria-label="Direct link to Interaction Quality" title="Direct link to Interaction Quality" translate="no">​</a></h3>
+<p>Measuring the quality of human-robot interaction:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="naturalness">Naturalness<a href="#naturalness" class="hash-link" aria-label="Direct link to Naturalness" title="Direct link to Naturalness" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Interaction Naturalness Score</strong>: Subjective rating of interaction naturalness</li>
+<li class=""><strong>Communication Fluency</strong>: Smoothness of human-robot communication</li>
+<li class=""><strong>Response Appropriateness</strong>: Appropriateness of robot responses</li>
+<li class=""><strong>Social Norm Compliance</strong>: Following of social interaction norms</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-experience">User Experience<a href="#user-experience" class="hash-link" aria-label="Direct link to User Experience" title="Direct link to User Experience" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>User Satisfaction</strong>: User satisfaction with interaction</li>
+<li class=""><strong>Task Completion Helpfulness</strong>: Helpfulness of robot in task completion</li>
+<li class=""><strong>Learning Curve</strong>: Time for users to become proficient</li>
+<li class=""><strong>Trust Building</strong>: Development of trust over interaction time</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="communication-effectiveness">Communication Effectiveness<a href="#communication-effectiveness" class="hash-link" aria-label="Direct link to Communication Effectiveness" title="Direct link to Communication Effectiveness" translate="no">​</a></h3>
+<p>Evaluating the effectiveness of communication channels:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="speech-communication">Speech Communication<a href="#speech-communication" class="hash-link" aria-label="Direct link to Speech Communication" title="Direct link to Speech Communication" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Command Success Rate</strong>: Percentage of commands executed correctly</li>
+<li class=""><strong>Clarification Requests</strong>: Frequency of requests for clarification</li>
+<li class=""><strong>Misunderstanding Rate</strong>: Rate of command misunderstandings</li>
+<li class=""><strong>Conversation Flow</strong>: Smoothness of multi-turn conversations</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="non-verbal-communication">Non-Verbal Communication<a href="#non-verbal-communication" class="hash-link" aria-label="Direct link to Non-Verbal Communication" title="Direct link to Non-Verbal Communication" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Gesture Recognition Accuracy</strong>: Accuracy of gesture understanding</li>
+<li class=""><strong>Expression Recognition</strong>: Accuracy of emotion recognition</li>
+<li class=""><strong>Gaze Following</strong>: Accuracy of gaze-based communication</li>
+<li class=""><strong>Proxemic Behavior</strong>: Appropriateness of spatial behavior</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="learning-and-adaptation">Learning and Adaptation<a href="#learning-and-adaptation" class="hash-link" aria-label="Direct link to Learning and Adaptation" title="Direct link to Learning and Adaptation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="learning-performance">Learning Performance<a href="#learning-performance" class="hash-link" aria-label="Direct link to Learning Performance" title="Direct link to Learning Performance" translate="no">​</a></h3>
+<p>Measuring the system&#x27;s ability to learn and improve:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="learning-speed">Learning Speed<a href="#learning-speed" class="hash-link" aria-label="Direct link to Learning Speed" title="Direct link to Learning Speed" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Learning Rate</strong>: Speed of learning new tasks</li>
+<li class=""><strong>Sample Efficiency</strong>: Performance improvement per training sample</li>
+<li class=""><strong>Convergence Time</strong>: Time to converge to stable performance</li>
+<li class=""><strong>Learning Plateaus</strong>: Frequency and duration of learning plateaus</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="transfer-learning">Transfer Learning<a href="#transfer-learning" class="hash-link" aria-label="Direct link to Transfer Learning" title="Direct link to Transfer Learning" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Task Transfer Success</strong>: Success rate of transferring skills to new tasks</li>
+<li class=""><strong>Domain Transfer</strong>: Success rate of transferring across domains</li>
+<li class=""><strong>Negative Transfer</strong>: Instances where learning hurts other tasks</li>
+<li class=""><strong>Transfer Efficiency</strong>: Efficiency of knowledge transfer</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="adaptation-capabilities">Adaptation Capabilities<a href="#adaptation-capabilities" class="hash-link" aria-label="Direct link to Adaptation Capabilities" title="Direct link to Adaptation Capabilities" translate="no">​</a></h3>
+<p>Measuring the system&#x27;s ability to adapt to new situations:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="environmental-adaptation">Environmental Adaptation<a href="#environmental-adaptation" class="hash-link" aria-label="Direct link to Environmental Adaptation" title="Direct link to Environmental Adaptation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Novel Environment Performance</strong>: Performance in new environments</li>
+<li class=""><strong>Adaptation Speed</strong>: Speed of adaptation to new conditions</li>
+<li class=""><strong>Generalization Ability</strong>: Performance on unseen situations</li>
+<li class=""><strong>Robustness to Changes</strong>: Performance under environmental changes</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-adaptation">User Adaptation<a href="#user-adaptation" class="hash-link" aria-label="Direct link to User Adaptation" title="Direct link to User Adaptation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Personalization Effectiveness</strong>: Effectiveness of user adaptation</li>
+<li class=""><strong>Preference Learning</strong>: Accuracy of learning user preferences</li>
+<li class=""><strong>Interaction Style Adaptation</strong>: Adaptation to user interaction styles</li>
+<li class=""><strong>Cultural Adaptation</strong>: Adaptation to different cultural contexts</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="efficiency-and-scalability">Efficiency and Scalability<a href="#efficiency-and-scalability" class="hash-link" aria-label="Direct link to Efficiency and Scalability" title="Direct link to Efficiency and Scalability" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="computational-efficiency">Computational Efficiency<a href="#computational-efficiency" class="hash-link" aria-label="Direct link to Computational Efficiency" title="Direct link to Computational Efficiency" translate="no">​</a></h3>
+<p>Measuring the computational resource usage:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="processing-performance">Processing Performance<a href="#processing-performance" class="hash-link" aria-label="Direct link to Processing Performance" title="Direct link to Processing Performance" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Real-Time Compliance</strong>: Percentage of operations meeting real-time constraints</li>
+<li class=""><strong>CPU Utilization</strong>: Average CPU usage during operation</li>
+<li class=""><strong>Memory Usage</strong>: Memory consumption during operation</li>
+<li class=""><strong>Power Consumption</strong>: Power usage per unit time</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="scalability-metrics">Scalability Metrics<a href="#scalability-metrics" class="hash-link" aria-label="Direct link to Scalability Metrics" title="Direct link to Scalability Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Multi-Task Performance</strong>: Performance degradation with multiple tasks</li>
+<li class=""><strong>Component Scaling</strong>: Performance with increasing number of components</li>
+<li class=""><strong>User Scaling</strong>: Performance with increasing number of users</li>
+<li class=""><strong>Environment Scaling</strong>: Performance with complex environments</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="comparative-evaluation">Comparative Evaluation<a href="#comparative-evaluation" class="hash-link" aria-label="Direct link to Comparative Evaluation" title="Direct link to Comparative Evaluation" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="baseline-comparisons">Baseline Comparisons<a href="#baseline-comparisons" class="hash-link" aria-label="Direct link to Baseline Comparisons" title="Direct link to Baseline Comparisons" translate="no">​</a></h3>
+<p>Comparing against baseline systems and approaches:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="performance-benchmarks">Performance Benchmarks<a href="#performance-benchmarks" class="hash-link" aria-label="Direct link to Performance Benchmarks" title="Direct link to Performance Benchmarks" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Task Performance vs. Baselines</strong>: Performance compared to baseline systems</li>
+<li class=""><strong>Efficiency vs. Baselines</strong>: Efficiency compared to baseline systems</li>
+<li class=""><strong>Safety vs. Baselines</strong>: Safety performance compared to baseline systems</li>
+<li class=""><strong>Cost-Benefit Analysis</strong>: Cost-effectiveness compared to alternatives</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="state-of-the-art-comparison">State-of-the-Art Comparison<a href="#state-of-the-art-comparison" class="hash-link" aria-label="Direct link to State-of-the-Art Comparison" title="Direct link to State-of-the-Art Comparison" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Performance vs. SOTA</strong>: Performance compared to state-of-the-art</li>
+<li class=""><strong>Innovation Metrics</strong>: Novel contributions compared to existing work</li>
+<li class=""><strong>Competitive Advantage</strong>: Advantages over competing approaches</li>
+<li class=""><strong>Limitation Analysis</strong>: Identification of current limitations</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="evaluation-methodology">Evaluation Methodology<a href="#evaluation-methodology" class="hash-link" aria-label="Direct link to Evaluation Methodology" title="Direct link to Evaluation Methodology" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="experimental-design">Experimental Design<a href="#experimental-design" class="hash-link" aria-label="Direct link to Experimental Design" title="Direct link to Experimental Design" translate="no">​</a></h3>
+<p>Best practices for conducting evaluations:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="controlled-experiments">Controlled Experiments<a href="#controlled-experiments" class="hash-link" aria-label="Direct link to Controlled Experiments" title="Direct link to Controlled Experiments" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Randomization</strong>: Proper randomization of experimental conditions</li>
+<li class=""><strong>Control Groups</strong>: Appropriate control conditions</li>
+<li class=""><strong>Blinding</strong>: Blinding where appropriate to reduce bias</li>
+<li class=""><strong>Replication</strong>: Sufficient replication for statistical validity</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="statistical-rigor">Statistical Rigor<a href="#statistical-rigor" class="hash-link" aria-label="Direct link to Statistical Rigor" title="Direct link to Statistical Rigor" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Sample Size</strong>: Adequate sample sizes for statistical power</li>
+<li class=""><strong>Effect Size</strong>: Consideration of effect sizes, not just significance</li>
+<li class=""><strong>Confidence Intervals</strong>: Reporting confidence intervals</li>
+<li class=""><strong>Multiple Comparisons</strong>: Proper handling of multiple comparisons</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="data-collection">Data Collection<a href="#data-collection" class="hash-link" aria-label="Direct link to Data Collection" title="Direct link to Data Collection" translate="no">​</a></h3>
+<p>Best practices for collecting evaluation data:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="measurement-accuracy">Measurement Accuracy<a href="#measurement-accuracy" class="hash-link" aria-label="Direct link to Measurement Accuracy" title="Direct link to Measurement Accuracy" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Calibrated Instruments</strong>: Use of calibrated measurement tools</li>
+<li class=""><strong>Multiple Measurements</strong>: Multiple measurements to reduce noise</li>
+<li class=""><strong>Ground Truth</strong>: Establishment of reliable ground truth</li>
+<li class=""><strong>Inter-Rater Reliability</strong>: Consistency across evaluators</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="data-quality">Data Quality<a href="#data-quality" class="hash-link" aria-label="Direct link to Data Quality" title="Direct link to Data Quality" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Outlier Detection</strong>: Identification and handling of outliers</li>
+<li class=""><strong>Missing Data</strong>: Proper handling of missing data</li>
+<li class=""><strong>Data Integrity</strong>: Ensuring data integrity and security</li>
+<li class=""><strong>Reproducibility</strong>: Ensuring experiments are reproducible</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="future-evaluation-trends">Future Evaluation Trends<a href="#future-evaluation-trends" class="hash-link" aria-label="Direct link to Future Evaluation Trends" title="Direct link to Future Evaluation Trends" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="emerging-metrics">Emerging Metrics<a href="#emerging-metrics" class="hash-link" aria-label="Direct link to Emerging Metrics" title="Direct link to Emerging Metrics" translate="no">​</a></h3>
+<p>New metrics for evaluating advanced humanoid systems:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="ethical-metrics">Ethical Metrics<a href="#ethical-metrics" class="hash-link" aria-label="Direct link to Ethical Metrics" title="Direct link to Ethical Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Fairness Metrics</strong>: Ensuring fair treatment across demographics</li>
+<li class=""><strong>Privacy Preservation</strong>: Metrics for privacy protection</li>
+<li class=""><strong>Bias Detection</strong>: Detection of algorithmic biases</li>
+<li class=""><strong>Ethical Decision Making</strong>: Evaluation of ethical reasoning</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="sustainability-metrics">Sustainability Metrics<a href="#sustainability-metrics" class="hash-link" aria-label="Direct link to Sustainability Metrics" title="Direct link to Sustainability Metrics" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Environmental Impact</strong>: Environmental footprint of operation</li>
+<li class=""><strong>Resource Sustainability</strong>: Sustainable use of resources</li>
+<li class=""><strong>Long-Term Viability</strong>: Long-term sustainability of approaches</li>
+<li class=""><strong>Circular Economy</strong>: Contribution to circular economic models</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="advanced-evaluation-techniques">Advanced Evaluation Techniques<a href="#advanced-evaluation-techniques" class="hash-link" aria-label="Direct link to Advanced Evaluation Techniques" title="Direct link to Advanced Evaluation Techniques" translate="no">​</a></h3>
+<p>Emerging techniques for comprehensive evaluation:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="continuous-evaluation">Continuous Evaluation<a href="#continuous-evaluation" class="hash-link" aria-label="Direct link to Continuous Evaluation" title="Direct link to Continuous Evaluation" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Online Monitoring</strong>: Continuous monitoring of system performance</li>
+<li class=""><strong>Automated Testing</strong>: Automated generation and execution of tests</li>
+<li class=""><strong>Living Benchmarks</strong>: Benchmarks that evolve over time</li>
+<li class=""><strong>Real-World Deployment Evaluation</strong>: Evaluation in real deployments</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="holistic-assessment">Holistic Assessment<a href="#holistic-assessment" class="hash-link" aria-label="Direct link to Holistic Assessment" title="Direct link to Holistic Assessment" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Multi-Stakeholder Evaluation</strong>: Evaluation from multiple stakeholder perspectives</li>
+<li class=""><strong>Longitudinal Studies</strong>: Long-term studies of system evolution</li>
+<li class=""><strong>Societal Impact</strong>: Assessment of broader societal impact</li>
+<li class=""><strong>Human-Centered Metrics</strong>: Metrics centered on human welfare</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="standardization-efforts">Standardization Efforts<a href="#standardization-efforts" class="hash-link" aria-label="Direct link to Standardization Efforts" title="Direct link to Standardization Efforts" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="evaluation-standards">Evaluation Standards<a href="#evaluation-standards" class="hash-link" aria-label="Direct link to Evaluation Standards" title="Direct link to Evaluation Standards" translate="no">​</a></h3>
+<p>Standardized approaches to humanoid evaluation:</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="international-standards">International Standards<a href="#international-standards" class="hash-link" aria-label="Direct link to International Standards" title="Direct link to International Standards" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>ISO Standards</strong>: International standards for robot evaluation</li>
+<li class=""><strong>IEEE Standards</strong>: IEEE standards for AI and robotics evaluation</li>
+<li class=""><strong>IEC Standards</strong>: International standards for electrotechnical evaluation</li>
+<li class=""><strong>Industry Consortium Standards</strong>: Industry-driven evaluation standards</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="benchmark-suites">Benchmark Suites<a href="#benchmark-suites" class="hash-link" aria-label="Direct link to Benchmark Suites" title="Direct link to Benchmark Suites" translate="no">​</a></h4>
+<ul>
+<li class=""><strong>Standardized Benchmarks</strong>: Widely accepted benchmark tasks</li>
+<li class=""><strong>Evaluation Protocols</strong>: Standardized evaluation procedures</li>
+<li class=""><strong>Reporting Guidelines</strong>: Standardized reporting of results</li>
+<li class=""><strong>Reproducibility Standards</strong>: Standards for reproducible evaluation</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="summary">Summary<a href="#summary" class="hash-link" aria-label="Direct link to Summary" title="Direct link to Summary" translate="no">​</a></h2>
+<p>Comprehensive evaluation metrics are essential for advancing VLA humanoid systems. They provide objective measures of performance, safety, and effectiveness while identifying areas for improvement. The metrics should cover all aspects of system operation, from low-level component performance to high-level human-robot interaction. As humanoid systems become more sophisticated, evaluation approaches must evolve to address new capabilities and challenges, including ethical considerations, sustainability, and long-term deployment impacts.</p></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/jallaluddin/frontend-book/tree/main/website/docs/module4/chapter4-capstone-humanoid/evaluation-metrics.mdx" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/physical-ai-humanoid-robotics-/docs/module4/chapter4-capstone-humanoid/simulation-scenarios"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Simulation Scenarios</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/physical-ai-humanoid-robotics-/docs/module4/glossary"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">VLA Systems Glossary</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#performance-evaluation" class="table-of-contents__link toc-highlight">Performance Evaluation</a><ul><li><a href="#task-completion-metrics" class="table-of-contents__link toc-highlight">Task Completion Metrics</a></li><li><a href="#navigation-performance" class="table-of-contents__link toc-highlight">Navigation Performance</a></li></ul></li><li><a href="#vision-system-evaluation" class="table-of-contents__link toc-highlight">Vision System Evaluation</a><ul><li><a href="#object-detection-and-recognition" class="table-of-contents__link toc-highlight">Object Detection and Recognition</a></li><li><a href="#scene-understanding" class="table-of-contents__link toc-highlight">Scene Understanding</a></li></ul></li><li><a href="#language-understanding-evaluation" class="table-of-contents__link toc-highlight">Language Understanding Evaluation</a><ul><li><a href="#speech-recognition" class="table-of-contents__link toc-highlight">Speech Recognition</a></li><li><a href="#natural-language-understanding" class="table-of-contents__link toc-highlight">Natural Language Understanding</a></li></ul></li><li><a href="#action-execution-evaluation" class="table-of-contents__link toc-highlight">Action Execution Evaluation</a><ul><li><a href="#manipulation-performance" class="table-of-contents__link toc-highlight">Manipulation Performance</a></li><li><a href="#locomotion-performance" class="table-of-contents__link toc-highlight">Locomotion Performance</a></li></ul></li><li><a href="#integration-and-coordination" class="table-of-contents__link toc-highlight">Integration and Coordination</a><ul><li><a href="#multi-modal-integration" class="table-of-contents__link toc-highlight">Multi-Modal Integration</a></li><li><a href="#planning-and-execution-integration" class="table-of-contents__link toc-highlight">Planning and Execution Integration</a></li></ul></li><li><a href="#safety-and-reliability" class="table-of-contents__link toc-highlight">Safety and Reliability</a><ul><li><a href="#safety-metrics" class="table-of-contents__link toc-highlight">Safety Metrics</a></li><li><a href="#reliability-metrics" class="table-of-contents__link toc-highlight">Reliability Metrics</a></li></ul></li><li><a href="#human-robot-interaction" class="table-of-contents__link toc-highlight">Human-Robot Interaction</a><ul><li><a href="#interaction-quality" class="table-of-contents__link toc-highlight">Interaction Quality</a></li><li><a href="#communication-effectiveness" class="table-of-contents__link toc-highlight">Communication Effectiveness</a></li></ul></li><li><a href="#learning-and-adaptation" class="table-of-contents__link toc-highlight">Learning and Adaptation</a><ul><li><a href="#learning-performance" class="table-of-contents__link toc-highlight">Learning Performance</a></li><li><a href="#adaptation-capabilities" class="table-of-contents__link toc-highlight">Adaptation Capabilities</a></li></ul></li><li><a href="#efficiency-and-scalability" class="table-of-contents__link toc-highlight">Efficiency and Scalability</a><ul><li><a href="#computational-efficiency" class="table-of-contents__link toc-highlight">Computational Efficiency</a></li></ul></li><li><a href="#comparative-evaluation" class="table-of-contents__link toc-highlight">Comparative Evaluation</a><ul><li><a href="#baseline-comparisons" class="table-of-contents__link toc-highlight">Baseline Comparisons</a></li></ul></li><li><a href="#evaluation-methodology" class="table-of-contents__link toc-highlight">Evaluation Methodology</a><ul><li><a href="#experimental-design" class="table-of-contents__link toc-highlight">Experimental Design</a></li><li><a href="#data-collection" class="table-of-contents__link toc-highlight">Data Collection</a></li></ul></li><li><a href="#future-evaluation-trends" class="table-of-contents__link toc-highlight">Future Evaluation Trends</a><ul><li><a href="#emerging-metrics" class="table-of-contents__link toc-highlight">Emerging Metrics</a></li><li><a href="#advanced-evaluation-techniques" class="table-of-contents__link toc-highlight">Advanced Evaluation Techniques</a></li></ul></li><li><a href="#standardization-efforts" class="table-of-contents__link toc-highlight">Standardization Efforts</a><ul><li><a href="#evaluation-standards" class="table-of-contents__link toc-highlight">Evaluation Standards</a></li></ul></li><li><a href="#summary" class="table-of-contents__link toc-highlight">Summary</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Modules</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/ros2-fundamentals">Introduction to ROS 2</a></li><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/rclpy-ai-control">AI-to-Robot Control</a></li><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/docs/module-1/humanoid-urdf">Humanoid Modeling</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://docs.ros.org/en/humble/" target="_blank" rel="noopener noreferrer" class="footer__link-item">ROS 2 Docs<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://docusaurus.io" target="_blank" rel="noopener noreferrer" class="footer__link-item">Docusaurus<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/physical-ai-humanoid-robotics-/blog">Blog</a></li><li class="footer__item"><a href="https://github.com/jallaluddin/frontend-book" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Physical AI & Humanoid Robotics Education. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>
