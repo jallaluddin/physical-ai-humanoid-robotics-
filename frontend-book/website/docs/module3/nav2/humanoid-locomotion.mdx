@@ -1,0 +1,211 @@
+---
+title: Humanoid Locomotion
+sidebar_position: 4
+---
+
+# Humanoid Locomotion with Nav2
+
+## Introduction
+
+Humanoid locomotion encompasses the complex control systems and movement patterns that enable bipedal robots to move in human-like ways. Unlike wheeled or tracked robots, humanoid robots must manage balance, coordinate multiple joints, and adapt to dynamic environments while maintaining stable locomotion. Nav2 provides specialized support for humanoid locomotion by integrating path planning with the complex control systems required for bipedal movement. This integration is crucial for the "planning" stage of the AI-Robot Brain pipeline, where navigation decisions must be translated into stable, balanced movement patterns.
+
+## Fundamentals of Humanoid Locomotion
+
+### Balance Control
+
+Maintaining balance is the foundation of humanoid locomotion:
+
+- **Center of Mass (CoM)**: Managing the robot's weight distribution
+- **Support Polygon**: Keeping CoM within the area of ground contact
+- **Zero Moment Point (ZMP)**: Controlling the point where ground reaction forces act
+- **Capture Point**: Predicting where to step to stop safely
+
+### Gait Patterns
+
+Humanoid robots use various walking patterns:
+
+- **Double Support Phase**: Both feet on ground for stability
+- **Single Support Phase**: One foot in contact while the other swings
+- **Walking Cycle**: Coordinated sequence of stance and swing phases
+- **Gait Parameters**: Step length, step width, and step timing
+
+### Joint Coordination
+
+Coordinated movement across multiple joints:
+
+- **Hip Control**: Managing forward propulsion and balance
+- **Knee Control**: Managing leg swing and support
+- **Ankle Control**: Managing balance and ground contact
+- **Upper Body**: Arm swing and trunk motion for balance
+
+## Locomotion Control Strategies
+
+### Model-Based Control
+
+Using mathematical models of robot dynamics:
+
+- **Linear Inverted Pendulum Model (LIPM)**: Simplified balance control model
+- **Cart-Table Model**: CoM control with simplified dynamics
+- **Full Dynamics Models**: Complete robot kinematics and dynamics
+- **Model Predictive Control**: Predictive optimization of movement
+
+### Feedback Control
+
+Using sensor feedback for real-time adjustments:
+
+- **Proprioceptive Feedback**: Joint position and force sensing
+- **Exteroceptive Feedback**: Vision and LIDAR-based environment sensing
+- **Inertial Feedback**: IMU-based balance and orientation sensing
+- **Adaptive Control**: Adjusting control parameters based on conditions
+
+### Pattern Generation
+
+Creating rhythmic movement patterns:
+
+- **Central Pattern Generators (CPGs)**: Neural network-based movement patterns
+- **Coupled Oscillators**: Synchronized oscillatory control systems
+- **Trajectory Libraries**: Pre-computed movement patterns
+- **Phase-Based Control**: Time-dependent control parameters
+
+## Nav2 Integration with Locomotion Systems
+
+### Path Following
+
+Adapting locomotion to follow planned paths:
+
+- **Velocity Profiles**: Adjusting walking speed based on path requirements
+- **Turning Control**: Modifying gait for curved paths
+- **Obstacle Avoidance**: Adjusting locomotion for dynamic obstacles
+- **Timing Coordination**: Synchronizing steps with navigation goals
+
+### Gait Adaptation
+
+Adjusting walking patterns based on navigation needs:
+
+- **Speed Adaptation**: Changing step frequency and length
+- **Stability Adaptation**: Increasing stability in challenging situations
+- **Terrain Adaptation**: Modifying gait for surface conditions
+- **Energy Adaptation**: Optimizing gait for energy efficiency
+
+### Balance Integration
+
+Coordinating navigation with balance systems:
+
+- **Predictive Control**: Anticipating balance needs during navigation
+- **Recovery Integration**: Coordinating fall recovery with navigation
+- **Disturbance Response**: Managing external forces during navigation
+- **Safe Navigation**: Prioritizing balance over navigation speed when needed
+
+## Locomotion Modes
+
+### Static Walking
+
+Slow, highly stable walking for challenging situations:
+
+- **Fixed ZMP**: Maintaining center of pressure in safe region
+- **Large Support Polygon**: Wide stance for maximum stability
+- **Slow Speed**: Careful, deliberate movement
+- **High Accuracy**: Precise foot placement
+
+### Dynamic Walking
+
+Natural-speed walking for efficient navigation:
+
+- **Moving ZMP**: Allowing controlled movement of center of pressure
+- **Moderate Support Polygon**: Balanced stance width
+- **Natural Speed**: Efficient movement comparable to human walking
+- **Adaptive Control**: Real-time balance adjustments
+
+### Fast Walking
+
+Increased speed for efficient navigation in safe areas:
+
+- **Extended ZMP Range**: Larger allowable center of pressure movement
+- **Optimized Timing**: Efficient step timing for speed
+- **Predictive Control**: Anticipating balance needs ahead of time
+- **Energy Optimization**: Balancing speed with energy consumption
+
+### Running
+
+Dynamic locomotion for rapid movement (advanced capability):
+
+- **Flight Phase**: Periods with no ground contact
+- **Impact Management**: Handling landing forces
+- **Balance Recovery**: Rapid balance restoration after impacts
+- **Energy Management**: Efficient energy storage and release
+
+## Humanoid-Specific Locomotion Challenges
+
+### Upper Body Coordination
+
+Managing arms and torso during locomotion:
+
+- **Arm Swing**: Natural arm movements for balance and momentum
+- **Trunk Control**: Maintaining upright posture during walking
+- **Head Stabilization**: Keeping vision stable during locomotion
+- **Manipulation Integration**: Coordinating walking with manipulation tasks
+
+### Multi-Task Coordination
+
+Performing other tasks while walking:
+
+- **Dual Tasking**: Walking while processing sensor data
+- **Attention Allocation**: Dividing attention between walking and other tasks
+- **Resource Sharing**: Managing computational resources between systems
+- **Priority Management**: Handling conflicts between tasks
+
+### Environmental Adaptation
+
+Adjusting locomotion to environmental conditions:
+
+- **Surface Properties**: Adapting to friction, compliance, and texture
+- **Obstacle Density**: Modifying gait for crowded environments
+- **Lighting Conditions**: Adapting to visibility constraints
+- **Acoustic Environment**: Responding to sound-based cues
+
+## Locomotion Performance Metrics
+
+### Stability Measures
+
+Quantifying balance and stability:
+
+- **ZMP Deviation**: Distance of center of pressure from desired point
+- **CoM Tracking**: Accuracy of center of mass control
+- **Step Success Rate**: Percentage of successful steps taken
+- **Recovery Frequency**: Number of balance recovery actions
+
+### Efficiency Measures
+
+Quantifying energy and computational efficiency:
+
+- **Energy Cost of Transport**: Energy consumed per unit distance
+- **Computational Load**: Processing requirements for locomotion control
+- **Battery Life**: Duration of operation on single charge
+- **Heat Generation**: Thermal management requirements
+
+### Performance Measures
+
+Quantifying navigation effectiveness:
+
+- **Walking Speed**: Average forward velocity achieved
+- **Turning Capability**: Ability to execute turns and direction changes
+- **Obstacle Negotiation**: Success rate in navigating around obstacles
+- **Terrain Adaptability**: Performance across different surface types
+
+## Learning Checkpoint: Humanoid Locomotion
+
+After reading this section, you should be able to answer the following questions:
+
+1. What are the fundamental components of humanoid balance control?
+2. How do different locomotion control strategies differ?
+3. How does Nav2 integrate with locomotion systems for navigation?
+4. What are the different locomotion modes available for humanoid robots?
+5. What are the key performance metrics for evaluating humanoid locomotion?
+
+Take a moment to reflect on these concepts before proceeding to the next chapter.
+
+## References
+
+- ROS 2 Navigation for Humanoid Locomotion: Technical Documentation
+- Humanoid Robot Control Systems: Academic Research and Technical Papers
+- Bipedal Walking Algorithms: Specialized Control Techniques and Models

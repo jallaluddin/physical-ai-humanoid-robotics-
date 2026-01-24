@@ -1,9 +1,37 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls:*)"
-    ],
-    "deny": [],
-    "ask": []
+      "Skill(sp.constitution)",
+      "Skill(sp.specify)",
+      "Bash(git fetch --all --prune)",
+      "Bash(.specify/scripts/powershell/create-new-feature.ps1 -Json \"Project: Physical AI & Humanoid Robotics — Module 1: The Robotic Nervous System \\(ROS 2\\)\n\nTarget Audience: CS / AI students with Python experience entering robotics\n\nFocus: Using ROS 2 as middleware to connect AI agents with humanoid robot sensors and actuators\n\nChapters \\(Must Include\\)\n\nROS 2 Fundamentals\n\nRole of middleware in Physical AI\n\nROS 2 architecture: nodes, topics, services, actions\n\nAI-to-Robot Control with rclpy\n\nBridging Python AI agents to ROS 2 controllers\n\nTranslating decisions into robot actions\n\nHumanoid Modeling with URDF\n\nLinks, joints, and kinematic structure\n\nDescribing humanoid bodies for simulation and control\n\nSuccess Criteria\n\nReader understands ROS 2 as a robotic nervous system\n\nReader can explain ROS 2 communication primitives\n\nReader can conceptually control a humanoid via Python and URDF\n\nConstraints\n\nFormat: Docusaurus MDX\n\nClear, instructional writing\n\nExecutable code or labeled pseudocode only\n\nNot Building\n\nROS 1 concepts\n\nLow-level motor control\n\nHardware-specific drivers\" --json --number 1 --short-name \"ros2-robotic-nervous-system\")",
+      "Skill(sp.plan)",
+      "Bash(.specify/scripts/powershell/setup-plan.ps1 -Json)",
+      "Bash(.specify/scripts/powershell/check-prerequisites.ps1 -Json)",
+      "Bash(ls -la specs/001-ros2-robotic-nervous-system/*.md)",
+      "Bash(.specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks)",
+      "Bash(git rev-parse --git-dir)",
+      "Bash(if [ ! -f .gitignore ])",
+      "Bash(then)",
+      "Bash(fi)",
+      "Bash(npx create-docusaurus@latest website classic --typescript=false)",
+      "Bash(npx create-docusaurus@latest website classic)",
+      "Bash(yes)",
+      "Bash(npx create-docusaurus@latest website classic --force)",
+      "Bash(.specify/scripts/bash/create-new-feature.sh --json --number 1 --short-name \"digital-twin\" \"Module 2: The Digital Twin \\(Gazebo & Unity\\)\n\nTarget audience: Students and developers learning Physical AI & Humanoid Robotics\nFocus: Physics-based simulation, environment construction, and sensor modeling for humanoid robots\n\nChapters:\n\nChapter 1: Physics Simulation in Gazebo \\(gravity, dynamics, collisions\\)\n\nChapter 2: High-Fidelity Digital Twins in Unity \\(rendering, environments, human-robot interaction\\)\n\nChapter 3: Sensor Simulation \\(LiDAR, depth cameras, IMUs\\)\n\nSuccess criteria:\n\nReader can explain how digital twins support robot training and testing\n\nAccurately describes Gazebo physics simulation fundamentals\n\nExplains Unity''s role in realism and interaction\n\nClearly differentiates simulated sensor types and their use cases\n\nConstraints:\n\nFormat: Markdown \\(.md\\) files for Docusaurus\n\nScope: Conceptual + practical understanding \\(no full codebases\\)\n\nTone: Technical but beginner-friendly\n\nConsistent with Module 1 terminology and structure\n\nNot building:\n\nReal-world hardware integration\n\nVendor-specific SDK comparisons\n\nAdvanced mathematical derivations\n\nFull production-level simulation pipelines\")",
+      "Bash(.specify/scripts/bash/setup-plan.sh)",
+      "Bash(.specify/scripts/powershell/update-agent-context.ps1 -AgentType claude)",
+      "Bash(.specify/scripts/bash/create-new-feature.sh --json --number 1 --short-name \"ai-robot-brain-isaac\" \"AI-native textbook module on The AI-Robot Brain using NVIDIA Isaac™\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json $true -Number 1 -ShortName \"ai-robot-brain-isaac\" -Description \"AI-native textbook module on The AI-Robot Brain using NVIDIA Isaac™\")",
+      "Bash(powershell -Command \"& {& ''.specify/scripts/powershell/create-new-feature.ps1'' -Number 1 -ShortName ''ai-robot-brain-isaac'' -Description ''AI-native textbook module on The AI-Robot Brain using NVIDIA Isaac™'' -Json $true}\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/update-agent-context.ps1\" -AgentType claude)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
+      "Bash(dir \"specs/001-ai-robot-brain-isaac/checklists/\")",
+      "Bash(.specify/scripts/powershell/create-new-feature.ps1 -Json \"Module 4: Vision-Language-Action \\(VLA\\) for the Physical AI & Humanoid Robotics textbook\n\nTarget audience: CS, AI, and Robotics students learning embodied intelligence\nFocus: Convergence of LLMs and robotics for perception → planning → action\nChapters:\n\nVoice-to-Action Pipelines – Using OpenAI Whisper to convert speech into robot-understandable commands\n\nCognitive Planning with LMs – Translating natural language tasks \\(e.g., \"Clean the room\"\\) into sequenced ROS 2 actions\n\nCapstone: Autonomous Humanoid – End-to-end simulated system combining voice input, navigation, vision-based object identification, and manipulation\n\nSuccess criteria:\n\nReader understands Vision-Language-Action architecture\n\nCan explain how voice, LLM reasoning, and ROS 2 integrate\n\nClear sense → plan → act flow demonstrated conceptually\n\nCapstone ties all subsystems into one coherent humanoid workflow\n\nConstraints:\n\nFormat: Markdown \\(.md\\) for Docusaurus docs\n\nStyle: Beginner-friendly, conceptual, no production code\n\nDiagrams and system flows allowed \\(no implementation tutorials\\)\n\nNot building:\n\nEthical or policy discussion of LMs\n\nVendor comparisons\n\nLow-level ROS 2 or model training code\" -Number 1 -ShortName \"vla-module\")",
+      "Bash(.specify/scripts/bash/create-new-feature.sh --json --number 1 --short-name \"vla-module\" \"Module 4: Vision-Language-Action \\(VLA\\) for the Physical AI & Humanoid Robotics textbook\n\nTarget audience: CS, AI, and Robotics students learning embodied intelligence\nFocus: Convergence of LLMs and robotics for perception → planning → action\nChapters:\n\nVoice-to-Action Pipelines – Using OpenAI Whisper to convert speech into robot-understandable commands\n\nCognitive Planning with LMs – Translating natural language tasks \\(e.g., \"Clean the room\"\\) into sequenced ROS 2 actions\n\nCapstone: Autonomous Humanoid – End-to-end simulated system combining voice input, navigation, vision-based object identification, and manipulation\n\nSuccess criteria:\n\nReader understands Vision-Language-Action architecture\n\nCan explain how voice, LLM reasoning, and ROS 2 integrate\n\nClear sense → plan → act flow demonstrated conceptually\n\nCapstone ties all subsystems into one coherent humanoid workflow\n\nConstraints:\n\nFormat: Markdown \\(.md\\) for Docusaurus docs\n\nStyle: Beginner-friendly, conceptual, no production code\n\nDiagrams and system flows allowed \\(no implementation tutorials\\)\n\nNot building:\n\nEthical or policy discussion of LMs\n\nVendor comparisons\n\nLow-level ROS 2 or model training code\")",
+      "Bash(git checkout -b 1-vla-module)"
+    ]
   }
 }

@@ -1,0 +1,81 @@
+---
+title: AI-to-Robot Control with rclpy
+sidebar_label: AI-to-Robot Control with rclpy
+sidebar_position: 2
+---
+
+# AI-to-Robot Control with rclpy
+
+## Bridging Python AI Agents to ROS 2 Controllers
+
+The rclpy library serves as the bridge between Python-based AI agents and ROS 2 controllers, enabling seamless translation of high-level AI decisions into actionable robot commands. This connection transforms abstract AI outputs into concrete robotic behaviors.
+
+## Setting Up rclpy Integration
+
+To establish communication between Python AI agents and ROS 2, you'll need to create nodes that can both receive AI decisions and send commands to robot controllers:
+
+```python
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import String
+from geometry_msgs.msg import Twist
+
+class AIController(Node):
+    def __init__(self):
+        super().__init__('ai_controller')
+
+        # Publisher to send commands to robot
+        self.cmd_vel_publisher = self.create_publisher(Twist, '/cmd_vel', 10)
+
+        # Subscriber to receive AI decisions
+        self.ai_decision_subscriber = self.create_subscription(
+            String,
+            'ai_decisions',
+            self.ai_decision_callback,
+            10
+        )
+
+    def ai_decision_callback(self, msg):
+        """Process AI decisions and convert to robot commands"""
+        decision = msg.data
+
+        # Translate AI decision to robot action
+        cmd_vel = self.translate_decision_to_command(decision)
+
+        # Publish command to robot
+        self.cmd_vel_publisher.publish(cmd_vel)
+
+    def translate_decision_to_command(self, decision):
+        """Convert AI decision string to Twist message"""
+        cmd_vel = Twist()
+
+        if decision == "move_forward":
+            cmd_vel.linear.x = 0.5  # Move forward at 0.5 m/s
+        elif decision == "turn_left":
+            cmd_vel.angular.z = 0.5  # Turn left at 0.5 rad/s
+        elif decision == "stop":
+            cmd_vel.linear.x = 0.0
+            cmd_vel.angular.z = 0.0
+
+        return cmd_vel
+```
+
+## Translating AI Decisions into Robot Actions
+
+The key challenge in AI-to-robot control is converting high-level AI outputs into specific robot commands. This translation involves:
+
+1. **Decision Parsing**: Interpreting the AI agent's output
+2. **Action Mapping**: Converting decisions to robot-appropriate commands
+3. **Safety Filtering**: Ensuring commands are safe and valid
+4. **Execution**: Publishing commands to the robot's control interface
+
+## Best Practices for AI-to-Robot Integration
+
+- **Error Handling**: Always include fallback behaviors for unexpected AI outputs
+- **Rate Limiting**: Control how frequently commands are sent to prevent overwhelming the robot
+- **State Awareness**: Consider the robot's current state when executing AI decisions
+- **Feedback Loop**: Implement mechanisms to report execution results back to the AI agent
+
+## Summary
+
+The rclpy library enables Python-based AI agents to communicate effectively with ROS 2 robot controllers. By properly structuring this bridge, we can create sophisticated robotic behaviors driven by artificial intelligence.

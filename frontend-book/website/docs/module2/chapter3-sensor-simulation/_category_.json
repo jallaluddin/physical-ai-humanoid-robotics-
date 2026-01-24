@@ -1,0 +1,8 @@
+{
+  "label": "Chapter 3: Sensor Simulation",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Understand sensor simulation concepts for LiDAR, depth cameras, and IMUs in digital twin environments."
+  }
+}

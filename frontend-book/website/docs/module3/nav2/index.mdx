@@ -1,0 +1,51 @@
+---
+title: Chapter 3 - Nav2
+sidebar_position: 1
+---
+
+# Chapter 3: Nav2 - Path Planning for Bipedal Humanoid Robots
+
+## Overview
+
+ROS 2 Navigation (Nav2) is a comprehensive navigation framework for mobile robots. It provides sophisticated path planning and navigation capabilities specifically adapted for bipedal humanoid robots, addressing the unique challenges of walking on two legs. Nav2 represents the "planning" stage of the AI-Robot Brain pipeline, where navigation decisions are translated into executable movement commands that respect the complex balance and coordination requirements of humanoid locomotion.
+
+## Key Concepts
+
+Nav2 for humanoid robots includes:
+
+- **Path Planning**: Algorithms for determining optimal routes through environments, with specialized considerations for humanoid kinematic constraints
+- **Bipedal Navigation**: Specialized navigation considering gait, balance, and footstep planning constraints unique to two-legged locomotion
+- **Humanoid Locomotion**: Movement planning accounting for humanoid-specific dynamics, balance control, and multi-joint coordination
+
+## Nav2 in the AI-Robot Brain Pipeline
+
+Nav2 represents the **planning** stage of the AI-Robot Brain pipeline, where:
+
+1. **Navigation goals** from high-level tasks are received
+2. **Optimal paths** are computed through the environment
+3. **Movement commands** are generated respecting humanoid constraints
+4. **Locomotion patterns** are coordinated with balance systems
+
+## Chapter Topics
+
+This chapter covers three key areas of Nav2:
+
+1. **[Path Planning](./path-planning)**: Learn how Nav2 computes optimal routes for humanoid robots with specialized constraints
+2. **[Bipedal Navigation](./bipedal-navigation)**: Discover the unique challenges of navigation for two-legged robots
+3. **[Humanoid Locomotion](./humanoid-locomotion)**: Understand how Nav2 integrates with complex balance and movement systems
+
+## Related Concepts
+
+This chapter connects to concepts in other chapters:
+
+- **[Chapter 1: Isaac Sim](../isaac-sim/)**: Robot behaviors planned in Nav2 can be tested and refined in Isaac Sim environments
+- **[Chapter 2: Isaac ROS](../isaac-ros/)**: The localization data from Isaac ROS is used by Nav2 for informed path planning
+
+## Learning Objectives
+
+After studying this chapter, you will understand:
+
+- How path planning algorithms adapt to bipedal locomotion requirements and kinematic constraints
+- The unique challenges of navigation for humanoid robots versus wheeled robots
+- How Nav2 systems integrate with perception and control systems for humanoid robots
+- The role of Nav2 in the broader AI-Robot Brain pipeline as the planning component

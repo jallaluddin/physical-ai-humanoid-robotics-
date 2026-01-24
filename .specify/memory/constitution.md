@@ -1,55 +1,44 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A -> 1.0.0 (Initial version based on project principles)
+Modified principles: None (new constitution)
+Added sections: All principles and sections (initial creation)
+Removed sections: None
+Templates requiring updates: N/A
+Follow-up TODOs: RATIFICATION_DATE to be updated when original adoption date is known
+-->
+
+# AI-native textbook: Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technical accuracy via primary sources
+All claims must be source-backed with ≥50% official docs or peer-reviewed sources; Zero plagiarism tolerance; Citations must follow APA style
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Embodied intelligence (sense → plan → act)
+Content must reflect real robotics systems with practical applications; Architectures must be embodied with sensing, planning, and acting components
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Clarity for CS/AI/Robotics learners
+Content must be written at Grade 11-13 level; Clear, instructional writing style required; Complex concepts must be broken down for accessibility
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Reproducibility and AI-native design
+Code examples must be executable or clearly labeled as pseudocode; All implementations must be reproducible; AI-native approaches prioritized
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Content Standards Compliance
+All content follows structural constraints (Docusaurus MDX format); Chapters aligned to ROS 2, Gazebo/Unity, NVIDIA Isaac, VLA; Architectures reflect real robotics systems
 
-### [PRINCIPLE_6_NAME]
+### Functional Requirements Adherence
+Embedded RAG chatbot must be scoped strictly to book content; Support user-selected text Q&A; Stack uses FastAPI, Neon Postgres, Qdrant, OpenAI Agents/ChatKit
 
+## Structural Constraints and Standards
 
-[PRINCIPLE__DESCRIPTION]
+Format: Docusaurus MDX; Chapters aligned to: ROS 2, Gazebo/Unity, NVIDIA Isaac, VLA; Code must be executable or labeled pseudocode; Architectures must reflect real robotics systems
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development and Deployment Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Built with Docusaurus using Spec-Kit Plus and Claude Code; Deployed on GitHub Pages; Personalization & Urdu translation must preserve correctness
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution supersedes all other practices; All implementations must verify compliance with core principles; No unverifiable claims or hallucinations allowed; Technically reviewable and reproducible content required; RAG answers must be grounded only in indexed content
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): Original adoption date unknown | **Last Amended**: 2026-01-22

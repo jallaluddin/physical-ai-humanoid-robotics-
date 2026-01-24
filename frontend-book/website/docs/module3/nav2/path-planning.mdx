@@ -1,0 +1,171 @@
+---
+title: Path Planning
+sidebar_position: 2
+---
+
+# Path Planning with Nav2
+
+## Introduction
+
+Path planning is a fundamental capability in robotics that enables robots to determine optimal routes from their current location to desired destinations while avoiding obstacles and respecting various constraints. The ROS 2 Navigation (Nav2) framework provides sophisticated path planning capabilities specifically designed for mobile robots, including specialized support for the unique challenges of bipedal humanoid navigation. Path planning forms the crucial "planning" stage of the AI-Robot Brain pipeline, translating high-level goals into executable movement commands.
+
+## Fundamentals of Path Planning
+
+Path planning involves several key components:
+
+- **Environment Representation**: Creating and maintaining maps of navigable spaces
+- **Goal Specification**: Defining destination points and navigation objectives
+- **Path Computation**: Calculating optimal or feasible paths through the environment
+- **Constraint Satisfaction**: Respecting robot kinematic and dynamic constraints
+- **Optimization Criteria**: Minimizing distance, time, energy, or other metrics
+
+## Types of Path Planning
+
+### Global Path Planning
+
+Global planners compute paths using complete environmental knowledge:
+
+- **Static Maps**: Using pre-built maps of known environments
+- **Optimal Paths**: Finding shortest or most efficient routes
+- **Multi-goal Planning**: Sequencing multiple destinations efficiently
+- **Path Validation**: Ensuring computed paths are traversable
+
+### Local Path Planning
+
+Local planners adapt to dynamic conditions near the robot:
+
+- **Obstacle Avoidance**: Navigating around unexpected obstacles
+- **Reactive Planning**: Adjusting paths in real-time
+- **Velocity Profiles**: Modifying speeds based on environmental conditions
+- **Safety Margins**: Maintaining safe distances from obstacles
+
+## Nav2 Path Planning Architecture
+
+### Plugin Infrastructure
+
+Nav2 uses a flexible plugin-based architecture:
+
+- **Planner Plugins**: Swappable global and local planners
+- **Costmap Integration**: Incorporating obstacle and inflation layers
+- **Controller Integration**: Seamless connection with trajectory controllers
+- **Recovery Behaviors**: Built-in strategies for navigation recovery
+
+### Costmap System
+
+The costmap system represents environmental constraints:
+
+- **Static Layer**: Incorporating fixed obstacles from maps
+- **Obstacle Layer**: Adding dynamic obstacles from sensors
+- **Inflation Layer**: Maintaining safety margins around obstacles
+- **Voxel Layer**: 3D obstacle representation for complex environments
+
+### Behavior Tree Integration
+
+Modern Nav2 uses behavior trees for flexible navigation:
+
+- **Modular Actions**: Composable navigation behaviors
+- **Conditional Logic**: Adaptive responses to navigation challenges
+- **Fallback Mechanisms**: Robust recovery from navigation failures
+- **Custom Behaviors**: Extendable architecture for specialized needs
+
+## Path Planning Algorithms
+
+### Graph-Based Methods
+
+- **A* Algorithm**: Optimal pathfinding with heuristic guidance
+- **Dijkstra's Algorithm**: Guaranteed optimal paths without heuristics
+- **D* Lite**: Dynamic replanning for changing environments
+- **Theta* Algorithm**: Any-angle pathfinding for smoother paths
+
+### Sampling-Based Methods
+
+- **RRT (Rapidly-exploring Random Trees)**: Probabilistically complete planning
+- **RRT***: Asymptotically optimal sampling-based planning
+- **PRM (Probabilistic Roadmap)**: Pre-computed roadmap for repeated queries
+- **EST (Expansive Space Trees)**: Adaptive sampling for complex environments
+
+### Optimization-Based Methods
+
+- **CHOMP (Covariant Hamiltonian Optimization)**: Trajectory optimization
+- **Trapezoidal Graphs**: Velocity profile optimization
+- **Model Predictive Control**: Online optimization for dynamic environments
+- **Quadratic Programming**: Constrained optimization approaches
+
+## Humanoid-Specific Path Planning Challenges
+
+Path planning for bipedal humanoid robots presents unique challenges:
+
+### Kinematic Constraints
+
+- **Foot Placement**: Requiring stable footholds at discrete locations
+- **Balance Requirements**: Maintaining center of mass within support polygon
+- **Step Size Limits**: Constrained by leg length and mobility
+- **Turning Radius**: Limited by foot placement geometry
+
+### Dynamic Considerations
+
+- **Center of Mass Dynamics**: Managing balance during movement transitions
+- **Zero Moment Point (ZMP)**: Maintaining dynamic stability during walking
+- **Capture Point Analysis**: Predicting and controlling balance recovery
+- **Gait Transitions**: Smooth transitions between different walking patterns
+
+### Terrain Adaptation
+
+- **Uneven Surfaces**: Navigating stairs, slopes, and rough terrain
+- **Narrow Passages**: Fitting through constrained spaces with wide stance
+- **Obstacle Clearance**: Managing upper body clearance while walking
+- **Surface Properties**: Adapting to slippery, soft, or unstable surfaces
+
+## Nav2 Planning Parameters
+
+### Global Planner Configuration
+
+Key parameters for global path planning:
+
+- **Resolution**: Grid resolution for path computation
+- **Footprint**: Robot shape and size for collision checking
+- **Tolerance**: Acceptable deviation from goal position
+- **Planner Frequency**: Rate of path replanning
+
+### Local Planner Configuration
+
+Parameters for local path adaptation:
+
+- **Velocity Limits**: Maximum linear and angular velocities
+- **Acceleration Limits**: Rate of velocity changes
+- **Lookahead Distance**: Horizon for path following
+- **Controller Frequency**: Rate of control updates
+
+## Path Planning Quality Metrics
+
+### Optimality Measures
+
+- **Path Length**: Total distance traveled
+- **Execution Time**: Time to reach destination
+- **Energy Consumption**: Power usage during navigation
+- **Smoothness**: Path curvature and continuity
+
+### Safety Measures
+
+- **Clearance**: Distance maintained from obstacles
+- **Success Rate**: Probability of successful navigation
+- **Collision Avoidance**: Prevention of obstacle contact
+- **Human Safety**: Protection of nearby humans
+
+## Learning Checkpoint: Path Planning
+
+After reading this section, you should be able to answer the following questions:
+
+1. What are the key components of path planning in robotics?
+2. How do global and local path planning differ?
+3. What are the main path planning algorithms used in Nav2?
+4. What unique challenges does path planning present for humanoid robots?
+5. How does Nav2's plugin architecture enhance path planning flexibility?
+
+Take a moment to reflect on these concepts before proceeding to the next topic.
+
+## References
+
+- ROS 2 Navigation (Nav2) Documentation: [https://navigation.ros.org/](https://navigation.ros.org/)
+- Path Planning in Robotics: Academic Research and Technical Papers
+- Humanoid Robot Navigation: Specialized Planning Algorithms and Techniques

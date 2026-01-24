@@ -1,0 +1,52 @@
+---
+title: Chapter 2 - Isaac ROS
+sidebar_position: 1
+---
+
+# Chapter 2: Isaac ROS - Hardware-Accelerated Visual SLAM & Navigation
+
+## Overview
+
+NVIDIA Isaac ROS provides hardware-accelerated perception and navigation libraries for robotics applications. It bridges the gap between raw sensor data and actionable navigation information, enabling real-time processing of complex perception tasks. Isaac ROS leverages NVIDIA's GPU technology to accelerate computationally intensive algorithms, making advanced perception and navigation capabilities accessible for real-time robotic applications.
+
+## Key Concepts
+
+Isaac ROS enables:
+
+- **Visual SLAM**: Simultaneous Localization and Mapping using visual sensors, with hardware-accelerated processing
+- **Hardware Acceleration**: Leverage of NVIDIA GPUs and specialized hardware for accelerated processing of perception algorithms
+- **Real-time Perception**: Processing of sensor data in real-time for navigation decisions, with optimized performance
+- **Navigation Systems**: Integrated navigation capabilities that work seamlessly with perception systems
+
+## Isaac ROS in the AI-Robot Brain Pipeline
+
+Isaac ROS represents the **localization** stage of the AI-Robot Brain pipeline, where:
+
+1. **Raw sensor data** from cameras and other sensors is processed
+2. **Environmental maps** are created and maintained
+3. **Robot position** is estimated within the environment
+4. **Navigation decisions** are made based on localization data
+
+## Chapter Topics
+
+This chapter covers three key areas of Isaac ROS:
+
+1. **[Visual SLAM](./visual-slam)**: Learn how Isaac ROS enables robots to simultaneously map their environment and locate themselves within it
+2. **[Hardware Acceleration](./hardware-acceleration)**: Discover how Isaac ROS leverages NVIDIA GPU technology for real-time performance
+3. **[Navigation Systems](./navigation-systems)**: Understand how Isaac ROS integrates perception and navigation for autonomous robot operation
+
+## Related Concepts
+
+This chapter connects to concepts in other chapters:
+
+- **[Chapter 1: Isaac Sim](../isaac-sim/)**: The perception systems in Isaac ROS can be trained using synthetic data generated in Isaac Sim
+- **[Chapter 3: Nav2](../nav2/)**: The localization data from Isaac ROS feeds into the planning algorithms in Nav2
+
+## Learning Objectives
+
+After studying this chapter, you will understand:
+
+- How Visual SLAM enables robots to map and navigate unknown environments in real-time
+- The benefits and implementation of hardware acceleration for robotic perception
+- How Isaac ROS systems integrate perception and navigation capabilities
+- The role of Isaac ROS in the broader AI-Robot Brain pipeline as the localization component

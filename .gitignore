@@ -1,3 +1,12 @@
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node.js/JavaScript
 node_modules/
 dist/
 build/
@@ -7,26 +16,21 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-target/
-*.class
-*.jar
-.gradle/
-bin/
-obj/
-*.user
-*.suo
-packages/
-*.exe
-*.test
-vendor/
-*.out
-.bundle/
-log/
-tmp/
-*.gem
-*.cache
-*.swp
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+
+# Docusaurus
+.docusaurus/
+build/
+.cache/
+node_modules/
+
+# Frontend Book Project
+frontend-book/node_modules/
+frontend-book/dist/
+frontend-book/build/
+frontend-book/.docusaurus/
+frontend-book/.cache/
+frontend-book/.env*
+frontend-book/__pycache__/
+frontend-book/.venv/
+frontend-book/venv/
+frontend-book/*.log

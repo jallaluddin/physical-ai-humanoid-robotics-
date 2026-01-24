@@ -1,0 +1,52 @@
+---
+title: ROS 2 Fundamentals
+sidebar_label: ROS 2 Fundamentals
+sidebar_position: 1
+---
+
+# ROS 2 Fundamentals
+
+## Introduction to ROS 2 as Middleware
+
+ROS 2 (Robot Operating System 2) serves as the nervous system of robotic applications, facilitating communication between different components of a robotic system. Just as our biological nervous system transmits signals between the brain and body parts, ROS 2 enables seamless communication between AI agents and robotic hardware.
+
+## The Role of Middleware in Physical AI
+
+Middleware acts as a bridge between different software components, abstracting the complexities of direct communication. In the context of Physical AI and robotics, ROS 2 provides:
+
+- **Abstraction**: Hides low-level networking details
+- **Interoperability**: Enables different programming languages to communicate
+- **Scalability**: Supports distributed systems across multiple machines
+- **Real-time capabilities**: Designed for time-sensitive robotic applications
+
+## ROS 2 Architecture: Nodes, Topics, Services, Actions
+
+### Nodes
+
+Nodes are the fundamental building blocks of a ROS 2 system. Each node represents a single process that performs specific computations. Nodes can be written in different programming languages and run on different machines.
+
+```python
+import rclpy
+from rclpy.node import Node
+
+class MinimalPublisher(Node):
+    def __init__(self):
+        super().__init__('minimal_publisher')
+        self.publisher = self.create_publisher(String, 'topic', 10)
+```
+
+### Topics
+
+Topics enable asynchronous, many-to-many communication between nodes through a publish-subscribe pattern. Publishers send messages to topics, and subscribers receive messages from topics.
+
+### Services
+
+Services provide synchronous, request-response communication between nodes. A client sends a request and waits for a response from a server.
+
+### Actions
+
+Actions are goal-oriented communication patterns that include feedback during execution, suitable for long-running tasks.
+
+## Summary
+
+Understanding ROS 2 as middleware is crucial for connecting AI agents with physical robotic systems. This architecture enables complex robotic behaviors by allowing different components to specialize and communicate efficiently.
