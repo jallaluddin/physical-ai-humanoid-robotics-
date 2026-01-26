@@ -1,0 +1,444 @@
+/* ./src/css/responsive.css - Mobile-first responsive design system for Physical AI & Humanoid Robotics Textbook */
+
+/* Mobile First Breakpoints */
+:root {
+  --mobile-max-width: 767.98px;
+  --tablet-min-width: 768px;
+  --tablet-max-width: 1023.98px;
+  --desktop-min-width: 1024px;
+  --desktop-max-width: 1279.98px;
+  --large-desktop-min-width: 1280px;
+}
+
+/* Base mobile styles */
+.responsive-container {
+  width: 100%;
+  max-width: 100vw;
+  padding-left: var(--ifm-spacing-horizontal);
+  padding-right: var(--ifm-spacing-horizontal);
+}
+
+/* Mobile-only styles */
+@media (max-width: 767.98px) {
+  .mobile-only {
+    display: block !important;
+  }
+
+  .tablet-up {
+    display: none !important;
+  }
+
+  .desktop-up {
+    display: none !important;
+  }
+
+  .mobile-hide {
+    display: none !important;
+  }
+
+  .mobile-show {
+    display: block !important;
+  }
+
+  /* Mobile-specific typography */
+  .mobile-text-sm {
+    font-size: 0.875rem;
+  }
+
+  .mobile-text-base {
+    font-size: 1rem;
+  }
+
+  .mobile-text-lg {
+    font-size: 1.125rem;
+  }
+
+  /* Mobile-specific spacing */
+  .mobile-padding {
+    padding: 0.5rem;
+  }
+
+  .mobile-margin {
+    margin: 0.5rem;
+  }
+
+  .mobile-pt-0 { padding-top: 0 !important; }
+  .mobile-pt-1 { padding-top: 0.25rem !important; }
+  .mobile-pt-2 { padding-top: 0.5rem !important; }
+  .mobile-pt-3 { padding-top: 0.75rem !important; }
+  .mobile-pt-4 { padding-top: 1rem !important; }
+  .mobile-pt-5 { padding-top: 1.25rem !important; }
+
+  .mobile-pb-0 { padding-bottom: 0 !important; }
+  .mobile-pb-1 { padding-bottom: 0.25rem !important; }
+  .mobile-pb-2 { padding-bottom: 0.5rem !important; }
+  .mobile-pb-3 { padding-bottom: 0.75rem !important; }
+  .mobile-pb-4 { padding-bottom: 1rem !important; }
+  .mobile-pb-5 { padding-bottom: 1.25rem !important; }
+
+  /* Mobile-specific layout */
+  .mobile-flex {
+    display: flex;
+  }
+
+  .mobile-flex-column {
+    flex-direction: column;
+  }
+
+  .mobile-flex-row {
+    flex-direction: row;
+  }
+
+  .mobile-w-full {
+    width: 100%;
+  }
+
+  .mobile-text-center {
+    text-align: center;
+  }
+
+  .mobile-text-left {
+    text-align: left;
+  }
+
+  .mobile-text-right {
+    text-align: right;
+  }
+}
+
+/* Tablet styles */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .tablet-only {
+    display: block !important;
+  }
+
+  .mobile-only {
+    display: none !important;
+  }
+
+  .desktop-up {
+    display: none !important;
+  }
+
+  .tablet-hide {
+    display: none !important;
+  }
+
+  .tablet-show {
+    display: block !important;
+  }
+
+  /* Tablet-specific typography */
+  .tablet-text-base {
+    font-size: 1rem;
+  }
+
+  .tablet-text-lg {
+    font-size: 1.125rem;
+  }
+
+  .tablet-text-xl {
+    font-size: 1.25rem;
+  }
+
+  /* Tablet-specific spacing */
+  .tablet-padding {
+    padding: 1rem;
+  }
+
+  .tablet-margin {
+    margin: 1rem;
+  }
+
+  /* Tablet-specific layout */
+  .tablet-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .tablet-flex {
+    display: flex;
+  }
+
+  .tablet-w-half {
+    width: 50%;
+  }
+
+  .tablet-text-center {
+    text-align: center;
+  }
+}
+
+/* Desktop styles */
+@media (min-width: 1024px) {
+  .desktop-up {
+    display: block !important;
+  }
+
+  .mobile-only {
+    display: none !important;
+  }
+
+  .tablet-only {
+    display: none !important;
+  }
+
+  .desktop-hide {
+    display: none !important;
+  }
+
+  .desktop-show {
+    display: block !important;
+  }
+
+  /* Desktop-specific typography */
+  .desktop-text-base {
+    font-size: 1rem;
+  }
+
+  .desktop-text-lg {
+    font-size: 1.125rem;
+  }
+
+  .desktop-text-xl {
+    font-size: 1.25rem;
+  }
+
+  .desktop-text-2xl {
+    font-size: 1.5rem;
+  }
+
+  /* Desktop-specific layout */
+  .desktop-grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .desktop-grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .desktop-w-third {
+    width: 33.333%;
+  }
+
+  .desktop-w-quarter {
+    width: 25%;
+  }
+
+  .desktop-w-three-quarters {
+    width: 75%;
+  }
+
+  .desktop-text-left {
+    text-align: left;
+  }
+}
+
+/* Large desktop styles */
+@media (min-width: 1280px) {
+  .large-desktop-up {
+    display: block !important;
+  }
+
+  .large-desktop-grid-5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .large-desktop-text-2xl {
+    font-size: 1.5rem;
+  }
+
+  .large-desktop-text-3xl {
+    font-size: 1.875rem;
+  }
+}
+
+/* Flexible grid system */
+.responsive-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.responsive-grid-1 {
+  grid-template-columns: 1fr;
+}
+
+.responsive-grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.responsive-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.responsive-grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Responsive navigation */
+.responsive-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .responsive-nav {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Responsive card layout */
+.responsive-card {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .responsive-card {
+    margin-bottom: 0;
+  }
+}
+
+/* Responsive image */
+.responsive-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.responsive-image-cover {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Responsive typography scaling */
+.responsive-text {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.responsive-heading {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+/* Container with responsive max-width */
+.responsive-container-fluid {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  .responsive-container-fluid {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .responsive-container-fluid {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .responsive-container-fluid {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .responsive-container-fluid {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .responsive-container-fluid {
+    max-width: 1320px;
+  }
+}
+
+/* Utility classes for responsive display */
+.d-mobile-none {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .d-mobile-none {
+    display: block;
+  }
+}
+
+.d-tablet-none {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .d-tablet-none {
+    display: none;
+  }
+}
+
+.d-desktop-none {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .d-desktop-none {
+    display: none;
+  }
+}
+
+/* Responsive button styles */
+.responsive-btn {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+  .responsive-btn {
+    width: auto;
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Responsive table */
+.responsive-table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Responsive form elements */
+.responsive-input {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Touch target optimization for mobile */
+.touch-target-mobile {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 12px;
+}
+
+@media (min-width: 768px) {
+  .touch-target-mobile {
+    min-height: 32px;
+    min-width: 32px;
+    padding: 8px;
+  }
+}

@@ -1,0 +1,114 @@
+/* ./src/components/Breadcrumb/styles.module.css - CSS Modules for Breadcrumb component */
+
+.breadcrumb {
+  padding: var(--spacing-3) 0;
+  margin-bottom: var(--spacing-4);
+}
+
+.breadcrumbList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--scale-sm);
+}
+
+.breadcrumbItem {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.breadcrumbLink {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  padding: var(--spacing-1) var(--spacing-2);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.breadcrumbLink:hover {
+  background-color: var(--ifm-color-emphasis-100);
+  text-decoration: underline;
+}
+
+.breadcrumbLink:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+.breadcrumbLinkActive {
+  color: var(--ifm-color-emphasis-800);
+  font-weight: 500;
+  padding: var(--spacing-1) var(--spacing-2);
+  background-color: var(--ifm-color-emphasis-100);
+  border-radius: 4px;
+}
+
+.breadcrumbSeparator {
+  margin: 0 var(--spacing-2);
+  color: var(--ifm-color-emphasis-500);
+  user-select: none;
+}
+
+/* Responsive design */
+@media (max-width: 767.98px) {
+  .breadcrumb {
+    padding: var(--spacing-2) 0;
+  }
+
+  .breadcrumbList {
+    font-size: var(--scale-xs);
+  }
+
+  .breadcrumbLink,
+  .breadcrumbLinkActive {
+    padding: var(--spacing-1);
+  }
+
+  .breadcrumbSeparator {
+    margin: 0 var(--spacing-1);
+  }
+}
+
+/* Alternative separators */
+.breadcrumbList--slash {
+  align-items: center;
+}
+
+.breadcrumbList--slash .breadcrumbSeparator::before {
+  content: '/';
+}
+
+.breadcrumbList--chevron {
+  align-items: center;
+}
+
+.breadcrumbList--chevron .breadcrumbSeparator::before {
+  content: '›';
+}
+
+/* Dark mode support */
+html[data-theme='dark'] .breadcrumbLink {
+  color: var(--ifm-color-primary-lighter);
+}
+
+html[data-theme='dark'] .breadcrumbLinkActive {
+  color: var(--ifm-color-emphasis-300);
+}
+
+html[data-theme='dark'] .breadcrumbSeparator {
+  color: var(--ifm-color-emphasis-500);
+}
+
+/* Accessibility enhancements */
+.breadcrumbItem[aria-current="page"] {
+  font-weight: 600;
+}
+
+.breadcrumbItem[aria-current="page"] .breadcrumbLinkActive {
+  background-color: var(--ifm-color-emphasis-200);
+}

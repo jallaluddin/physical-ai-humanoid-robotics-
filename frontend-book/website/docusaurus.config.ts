@@ -26,12 +26,10 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
           editUrl:
             'https://github.com/jallaluddin/frontend-book/tree/main/website/',
+          showLastUpdateTime: true,
+          showLastUpdateAuthor: true,
         },
-        blog: {
-          showReadingTime: true,
-          editUrl:
-            'https://github.com/jallaluddin/frontend-book/tree/main/website/',
-        },
+        blog: false,
         theme: { customCss: './src/css/custom.css' },
       } satisfies Preset.Options,
     ],
@@ -45,7 +43,7 @@ const config: Config = {
       logo: { alt: 'Logo', src: 'img/logo.svg' },
       items: [
         { type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Modules' },
-        { to: '/blog', label: 'Blog', position: 'left' },
+       // { to: '/blog', label: 'Blog', position: 'left' },
         { href: 'https://github.com/jallaluddin/frontend-book', label: 'GitHub', position: 'right' },
       ],
     },
@@ -55,9 +53,10 @@ const config: Config = {
         {
           title: 'Modules',
           items: [
-            { label: 'Introduction to ROS 2', to: '/docs/module-1/ros2-fundamentals' },
-            { label: 'AI-to-Robot Control', to: '/docs/module-1/rclpy-ai-control' },
-            { label: 'Humanoid Modeling', to: '/docs/module-1/humanoid-urdf' },
+            { label: 'Module 1: ROS 2 Fundamentals', to: '/docs/module-1/introduction' },
+            { label: 'Module 2: The Digital Twin ', to: '/docs/module2/' },
+            { label: 'Module 3: AI-Robot Brain', to: '/docs/module3/' },
+            { label: 'Module 4: VLA Systems', to: '/docs/module4/' },
           ],
         },
         {
@@ -70,7 +69,7 @@ const config: Config = {
         {
           title: 'More',
           items: [
-            { label: 'Blog', to: '/blog' },
+          //  { label: 'Blog', to: '/blog' },
             { label: 'GitHub', href: 'https://github.com/jallaluddin/frontend-book' },
           ],
         },

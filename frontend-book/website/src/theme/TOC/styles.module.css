@@ -1,0 +1,125 @@
+/* ./src/theme/TOC/styles.module.css - Styles for improved table of contents */
+
+.quickLinksContainer {
+  margin-bottom: var(--spacing-4);
+  padding: var(--spacing-4);
+  background-color: var(--ifm-color-emphasis-100);
+  border-radius: var(--ifm-global-radius);
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+.quickLinks {
+  margin: 0;
+}
+
+.quickLinksTitle {
+  margin: 0 0 var(--spacing-3) 0;
+  font-size: var(--scale-base);
+  font-weight: 600;
+  color: var(--ifm-heading-color);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.quickLinksList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-2);
+}
+
+.quickLinksItem {
+  margin: 0;
+}
+
+.quickLinksLink {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-2);
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  color: var(--ifm-font-color-base);
+  font-size: var(--scale-sm);
+}
+
+.quickLinksLink:hover {
+  background-color: var(--ifm-color-emphasis-200);
+  transform: translateX(4px);
+}
+
+.quickLinksLink:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.quickLinksLinkActive {
+  background-color: var(--ifm-color-primary-lightest);
+  color: var(--ifm-color-primary-darker);
+  font-weight: 500;
+}
+
+.quickLinksIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+}
+
+.quickLinksLabel {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* TOC container styles */
+.tocContainer {
+  transition: all 0.3s ease;
+}
+
+.tocContainerSticky {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + var(--spacing-4));
+  align-self: flex-start;
+}
+
+/* Responsive design */
+@media (max-width: 991.98px) {
+  .quickLinksContainer {
+    padding: var(--spacing-3);
+  }
+
+  .quickLinksList {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-1);
+  }
+
+  .quickLinksLink {
+    font-size: var(--scale-xs);
+  }
+}
+
+@media (min-width: 992px) {
+  .quickLinksList {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+/* Dark mode support */
+html[data-theme='dark'] .quickLinksContainer {
+  background-color: var(--ifm-color-emphasis-900);
+}
+
+html[data-theme='dark'] .quickLinksLink:hover {
+  background-color: var(--ifm-color-emphasis-800);
+}
+
+html[data-theme='dark'] .quickLinksLinkActive {
+  background-color: color-mix(in srgb, var(--ifm-color-primary) 15%, transparent);
+  color: var(--ifm-color-primary-lighter);
+}

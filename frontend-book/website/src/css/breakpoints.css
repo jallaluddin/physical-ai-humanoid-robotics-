@@ -1,0 +1,86 @@
+/* ./src/css/breakpoints.css - Responsive breakpoints for Physical AI & Humanoid Robotics Textbook */
+
+/* Breakpoint definitions */
+:root {
+  --ifm-breakpoint-xs: 0;
+  --ifm-breakpoint-sm: 576px;
+  --ifm-breakpoint-md: 768px;
+  --ifm-breakpoint-lg: 992px;
+  --ifm-breakpoint-xl: 1200px;
+  --ifm-breakpoint-xxl: 1400px;
+}
+
+/* Alternative naming convention for Tailwind compatibility */
+:root {
+  --screen-xs: 0;
+  --screen-sm: 576px;
+  --screen-md: 768px;
+  --screen-lg: 992px;
+  --screen-xl: 1200px;
+  --screen-xxl: 1400px;
+}
+
+/* Media query mixins for consistent responsive design */
+@media (min-width: 576px) {
+  /* Small devices (landscape phones, 576px and up) */
+  .responsive-container-sm {
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  /* Medium devices (tablets, 768px and up) */
+  .responsive-container-md {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 992px) {
+  /* Large devices (desktops, 992px and up) */
+  .responsive-container-lg {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  /* Extra large devices (large desktops, 1200px and up) */
+  .responsive-container-xl {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Touch target size for accessibility */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px;
+}
+
+/* Responsive adjustments for mobile-first approach */
+@media (max-width: 767.98px) {
+  .mobile-padding {
+    padding: 0.5rem;
+  }
+
+  .mobile-margin {
+    margin: 0.5rem;
+  }
+
+  .mobile-text-center {
+    text-align: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .tablet-desktop-only {
+    display: block;
+  }
+}

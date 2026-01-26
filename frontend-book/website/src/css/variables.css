@@ -1,0 +1,66 @@
+/* ./src/css/variables.css - Global CSS variables for Physical AI & Humanoid Robotics Textbook */
+
+:root {
+  /* Primary Colors */
+  --ifm-color-primary: #72e0f3;
+  --ifm-color-primary-dark: #1967d2;
+  --ifm-color-primary-darker: #185abc;
+  --ifm-color-primary-darkest: #174896;
+  --ifm-color-primary-light: #3b8cff;
+  --ifm-color-primary-lighter: #4d96ff;
+  --ifm-color-primary-lightest: #60a3ff;
+
+  /* Secondary Colors */
+  --ifm-color-secondary: #34a853;
+  --ifm-color-secondary-dark: #137333;
+  --ifm-color-secondary-darker: #0d5c28;
+  --ifm-color-secondary-darkest: #0a451d;
+  --ifm-color-secondary-light: #50b96d;
+  --ifm-color-secondary-lighter: #6bc986;
+  --ifm-color-secondary-lightest: #86da9f;
+
+  /* Accent Colors */
+  --ifm-color-accent: #fbbc04;
+  --ifm-color-accent-dark: #f29902;
+  --ifm-color-accent-darker: #e68602;
+  --ifm-color-accent-darkest: #d97301;
+  --ifm-color-accent-light: #fcc934;
+  --ifm-color-accent-lighter: #fdd65c;
+  --ifm-color-accent-lightest: #fee385;
+
+  /* Module Color Schemes */
+  --module-color-1: #e8f0fe; /* Blue tint for module 1 */
+  --module-color-2: #e6f4ea; /* Green tint for module 2 */
+  --module-color-3: #fef7e8; /* Yellow tint for module 3 */
+  --module-color-4: #fce8f3; /* Pink tint for module 4 */
+  --module-color-5: #f0eaff; /* Purple tint for module 5 */
+
+  /* Typography Variables */
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
+  --ifm-font-family-monospace: 'Fira Code', Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+
+  /* Spacing Variables */
+  --ifm-global-spacing: 1rem;
+  --ifm-spacing-xs: calc(var(--ifm-global-spacing) * 0.25);
+  --ifm-spacing-sm: calc(var(--ifm-global-spacing) * 0.5);
+  --ifm-spacing-md: var(--ifm-global-spacing);
+  --ifm-spacing-lg: calc(var(--ifm-global-spacing) * 1.5);
+  --ifm-spacing-xl: calc(var(--ifm-global-spacing) * 2);
+  --ifm-spacing-2xl: calc(var(--ifm-global-spacing) * 3);
+  --ifm-spacing-3xl: calc(var(--ifm-global-spacing) * 4);
+
+  /* Border Radius */
+  --ifm-global-radius: 8px;
+  --ifm-global-radius-small: 4px;
+  --ifm-global-radius-large: 12px;
+
+  /* Shadow Variables */
+  --ifm-global-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --ifm-global-shadow-medium: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --ifm-global-shadow-large: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  /* Z-Index Variables */
+  --ifm-z-index-dropdown: 1000;
+  --ifm-z-index-fixed: 1030;
+  --ifm-z-index-sticky: 1020;
+}

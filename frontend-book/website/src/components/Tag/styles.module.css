@@ -1,0 +1,184 @@
+/* ./src/components/Tag/styles.module.css - Styles for enhanced content tagging system */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  padding: var(--spacing-1) var(--spacing-2);
+  border-radius: 12px;
+  font-size: var(--scale-xs);
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  cursor: default;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.tag--clickable {
+  cursor: pointer;
+}
+
+.tag--clickable:hover {
+  transform: translateY(-1px);
+}
+
+.tag--clickable:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* Color variants */
+.tagPrimary {
+  background-color: var(--ifm-color-primary-lightest);
+  color: var(--ifm-color-primary-darker);
+}
+
+.tagSecondary {
+  background-color: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-emphasis-800);
+}
+
+.tagSuccess {
+  background-color: var(--ifm-color-success-lightest);
+  color: var(--ifm-color-success-darker);
+}
+
+.tagWarning {
+  background-color: var(--ifm-color-warning-lightest);
+  color: var(--ifm-color-warning-darker);
+}
+
+.tagDanger {
+  background-color: var(--ifm-color-danger-lightest);
+  color: var(--ifm-color-danger-darker);
+}
+
+.tagInfo {
+  background-color: var(--ifm-color-info-lightest);
+  color: var(--ifm-color-info-darker);
+}
+
+/* Outline variant */
+.tagOutline {
+  background-color: transparent;
+  border: 1px solid currentColor;
+}
+
+.tag--outline.tagPrimary {
+  color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+}
+
+.tag--outline.tagSecondary {
+  color: var(--ifm-color-emphasis-700);
+  border-color: var(--ifm-color-emphasis-500);
+}
+
+.tag--outline.tagSuccess {
+  color: var(--ifm-color-success);
+  border-color: var(--ifm-color-success);
+}
+
+.tag--outline.tagWarning {
+  color: var(--ifm-color-warning);
+  border-color: var(--ifm-color-warning);
+}
+
+.tag--outline.tagDanger {
+  color: var(--ifm-color-danger);
+  border-color: var(--ifm-color-danger);
+}
+
+.tag--outline.tagInfo {
+  color: var(--ifm-color-info);
+  border-color: var(--ifm-color-info);
+}
+
+/* Size variants */
+.tagSmall {
+  padding: var(--spacing-0) var(--spacing-1);
+  font-size: var(--scale-xs);
+  border-radius: 8px;
+}
+
+.tagMedium {
+  padding: var(--spacing-1) var(--spacing-2);
+  font-size: var(--scale-xs);
+}
+
+.tagLarge {
+  padding: var(--spacing-2) var(--spacing-3);
+  font-size: var(--scale-sm);
+  border-radius: 16px;
+}
+
+/* Icon styles */
+.tagIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--scale-xs);
+  line-height: 1;
+}
+
+/* Label styles */
+.tagLabel {
+  line-height: 1;
+}
+
+/* Tag group styles */
+.tagGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+  margin: var(--spacing-2) 0;
+}
+
+.tagGroupTag {
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 767.98px) {
+  .tag {
+    font-size: var(--scale-xs);
+    padding: var(--spacing-0) var(--spacing-1);
+  }
+
+  .tagGroup {
+    gap: var(--spacing-1);
+  }
+}
+
+/* Dark mode support */
+html[data-theme='dark'] .tagPrimary {
+  background-color: color-mix(in srgb, var(--ifm-color-primary) 15%, transparent);
+  color: var(--ifm-color-primary-lighter);
+}
+
+html[data-theme='dark'] .tagSecondary {
+  background-color: color-mix(in srgb, var(--ifm-color-emphasis-700) 20%, transparent);
+  color: var(--ifm-color-emphasis-300);
+}
+
+html[data-theme='dark'] .tagSuccess {
+  background-color: color-mix(in srgb, var(--ifm-color-success) 15%, transparent);
+  color: var(--ifm-color-success-lighter);
+}
+
+html[data-theme='dark'] .tagWarning {
+  background-color: color-mix(in srgb, var(--ifm-color-warning) 15%, transparent);
+  color: var(--ifm-color-warning-lighter);
+}
+
+html[data-theme='dark'] .tagDanger {
+  background-color: color-mix(in srgb, var(--ifm-color-danger) 15%, transparent);
+  color: var(--ifm-color-danger-lighter);
+}
+
+html[data-theme='dark'] .tagInfo {
+  background-color: color-mix(in srgb, var(--ifm-color-info) 15%, transparent);
+  color: var(--ifm-color-info-lighter);
+}

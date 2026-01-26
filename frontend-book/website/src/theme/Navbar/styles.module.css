@@ -1,0 +1,178 @@
+/* ./src/theme/Navbar/styles.module.css - Styles for enhanced Navbar component */
+
+.navbarEnhanced {
+  background-color: var(--ifm-navbar-background-color);
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  padding: var(--spacing-2) 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-4);
+}
+
+.modulesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-3);
+  align-items: center;
+}
+
+.moduleLink {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-2) var(--spacing-3);
+  border-radius: var(--ifm-global-radius);
+  text-decoration: none;
+  font-size: var(--scale-sm);
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.moduleLink:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--ifm-global-shadow-medium);
+}
+
+.moduleLink:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.moduleLinkPrimary {
+  background-color: var(--module-color-1);
+  color: var(--ifm-color-primary-darker);
+  border-color: var(--ifm-color-primary);
+}
+
+.moduleLinkSecondary {
+  background-color: var(--module-color-2);
+  color: var(--ifm-color-secondary-darker);
+  border-color: var(--ifm-color-secondary);
+}
+
+.moduleLinkAccent {
+  background-color: var(--module-color-3);
+  color: var(--ifm-color-accent-darker);
+  border-color: var(--ifm-color-accent);
+}
+
+.moduleLinkTertiary {
+  background-color: #fce8f3;
+  color: #881391;
+  border-color: #cc7aa8;
+}
+
+.moduleLinkText {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+}
+
+.searchContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  padding: var(--spacing-2) var(--spacing-4) var(--spacing-2) var(--spacing-3);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 20px;
+  font-size: var(--scale-sm);
+  min-width: 200px;
+  transition: all 0.2s ease;
+}
+
+.searchInput:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+  border-color: var(--ifm-color-primary);
+}
+
+.searchInputFocused {
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+  width: 240px;
+}
+
+.clearButton {
+  position: absolute;
+  right: var(--spacing-2);
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--ifm-color-emphasis-600);
+  padding: var(--spacing-1);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--scale-xs);
+}
+
+.clearButton:hover {
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+/* Responsive design */
+@media (max-width: 991.98px) {
+  .container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .modulesGrid {
+    justify-content: center;
+  }
+
+  .searchContainer {
+    width: 100%;
+  }
+
+  .searchInput {
+    width: 100%;
+  }
+
+  .searchInputFocused {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .modulesGrid {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .moduleLink {
+    justify-content: center;
+  }
+}
+
+/* Dark mode support */
+html[data-theme='dark'] .moduleLinkPrimary {
+  background-color: color-mix(in srgb, var(--ifm-color-primary) 15%, transparent);
+  color: var(--ifm-color-primary-lighter);
+}
+
+html[data-theme='dark'] .moduleLinkSecondary {
+  background-color: color-mix(in srgb, var(--ifm-color-secondary) 15%, transparent);
+  color: var(--ifm-color-secondary-lighter);
+}
+
+html[data-theme='dark'] .moduleLinkAccent {
+  background-color: color-mix(in srgb, var(--ifm-color-accent) 15%, transparent);
+  color: var(--ifm-color-accent-lighter);
+}
+
+html[data-theme='dark'] .moduleLinkTertiary {
+  background-color: color-mix(in srgb, #cc7aa8 15%, transparent);
+  color: #f3a7d0;
+}
